@@ -10,7 +10,9 @@ const SideBar = () => {
                         <Drawer.Title>Charles Kolb</Drawer.Title>
                     </Drawer.Header>
                     <Drawer.Content>
-                        <p>A slide-in panel from the edge of the screen for contextual content.</p>
+                        <p>Introduction:</p>
+                        <p>Hello I'm Charles Kolb welcome to my dev page!</p>
+                        <p>Please click on the tabs to the left to learn more about me!</p>
                     </Drawer.Content>
                 </Drawer.Popup>
             </Drawer.Portal>

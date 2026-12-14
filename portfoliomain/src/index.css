@@ -30,6 +30,12 @@
   }
 }
 
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
     --text: #9ca3af;

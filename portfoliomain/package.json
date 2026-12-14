@@ -13,7 +13,7 @@
     "@primeicons/react": "^8.1.0",
     "@primereact/ui": "^11.2.4",
     "@primeuix/themes": "^3.1.1",
-    "boostrap": "^2.0.0",
+    "bootstrap": "^5.3.9",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "zustand": "^5.1.0"

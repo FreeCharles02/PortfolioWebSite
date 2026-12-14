@@ -35,7 +35,6 @@ const ProjectCard = ({ imageSrc, name, description, githubLink, repoLink }: Proj
                     </Card.Content>
                     <Card.Footer className="flex items-center gap-2 mt-4">
                         <Button className="flex-1" severity="secondary" variant="outlined" onClick={() => window.open(githubLink, '_blank')}>
-                            <GithubIcon />
                             GitHub
                         </Button>
                         <Button className="flex-1" onClick={() => window.open(repoLink, '_blank')}>

@@ -29,7 +29,7 @@ const TabBar = () => {
     const [activeTab, setActiveTab] = React.useState<TabsRootProps['value']>('about');
 
     return (
-        <div className="navbar-container">
+        <div>
             <Tabs.Root value={activeTab} onValueChange={(e: TabsRootChangeEvent) => setActiveTab(e.value)}>
                 <Tabs.List>
                     {tabs.map((tab) => (

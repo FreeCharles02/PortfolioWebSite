@@ -1,5 +1,5 @@
 import './App.css'
-import SideBar from "./components/sidebar"
+import SideBar from "./components/main/sidebar"
 
 function App() {
 

@@ -1,10 +1,10 @@
 import { Drawer } from '@primereact/ui/drawer'
-import profilePhoto from '../assets/photoatrehma.jpg'
+import profilePhoto from "../../assets/photoatrehma.jpg"
 const SideBar = () => {
     return(
         <Drawer.Root open dismissable={false} trapped={false} blockScroll={false} position="left">
             <Drawer.Portal>
-                <Drawer.Popup style={{ width: '40%' }}>
+                <Drawer.Popup style={{ width: '20%' }}>
                     <Drawer.Header>
                         <img src={profilePhoto} height={320} />
                         <Drawer.Title>Charles Kolb</Drawer.Title>

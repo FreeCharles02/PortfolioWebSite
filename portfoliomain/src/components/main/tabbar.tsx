@@ -31,7 +31,7 @@ const TabBar = () => {
     return (
         <div>
             <Tabs.Root value={activeTab} onValueChange={(e: TabsRootChangeEvent) => setActiveTab(e.value)}>
-                <Tabs.List>
+                <Tabs.List className="w-full">
                     {tabs.map((tab) => (
                         <Tabs.Tab key={tab.id} value={tab.id}>
                             {tab.title}

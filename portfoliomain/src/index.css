@@ -1,7 +1,7 @@
 #root {
-  width: 1126px;
+  width: 100%;
   max-width: 100%;
-  margin: 0 auto;
+  margin: 0;
   min-height: 100svh;
   display: flex;
   flex-direction: column;
@@ -26,6 +26,11 @@ p {
   color: #1e88e5 !important;
 }
 
-.p-tabs .p-tablist .p-tab[aria-selected="true"] ~ .p-tabs-indicator {
+.p-tabs .p-tablist .p-tab {
+  flex: 1 1 0;
+  text-align: center;
+}
+
+.p-tabs .p-tablist .p-tablist-active-bar {
   background: #1e88e5 !important;
 }

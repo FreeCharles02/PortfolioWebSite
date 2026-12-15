@@ -1,6 +1,7 @@
 import ProjectCard from "./misc/projectcard"
 import photonflight from "../../assets/dronelaptop.jpg"
 import photonflightui from "../../assets/uiflight.png"
+import storm25 from "../../assets/STORM25.jpg"
 
 const Projects = () => {
     const githubLink = "https://github.com/FreeCharles02"
@@ -18,6 +19,14 @@ const projectdata = [
         description: "Electron desktop app that connects to a Java gRPC backend to monitor and control the PhotonFlight LiDAR drone in real time, including live point-cloud streaming over a secure Tailscale link.",
         githubLink: githubLink,
         repoLink: "https://github.com/PhotonFlightTeam/PhotonFlight_Electron"
+    },
+
+    {
+        imageSrc: storm25,
+        name: "Storm 2025 Submission",
+        description: "Lead and assisted in programming a tel-operated robot to navigate a disaster relief scenario involving hailstorm",
+        githubLink: githubLink,
+        repoLink: "https://github.com/FreeCharles02/Robot-Controller"
     },
 ]
     return(

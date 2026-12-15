@@ -15,10 +15,10 @@ interface ProjectCardProps {
 const ProjectCard = ({ imageSrc, name, description, githubLink, repoLink }: ProjectCardProps) => {
     return (
         <div>
-            <Card.Root className="max-w-sm mx-auto overflow-hidden">
+            <Card.Root className="w-60 mx-auto overflow-hidden">
                 <Card.Header className="relative">
                     <img
-                        className="w-full max-h-42 object-cover"
+                        className="block w-full h-auto"
                         alt={name}
                         src={imageSrc}
                     />

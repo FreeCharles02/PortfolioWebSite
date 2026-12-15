@@ -1,10 +1,10 @@
 import ProjectCard from "./misc/projectcard"
-
+import photonflight from "../../assets/dronelaptop.jpg"
 
 const Projects = () => {
 const projectdata = [
     {
-        imageSrc: "./", 
+        imageSrc: photonflight, 
         name: "PhotonFlight", 
         description: "PhotonFlight",
         githubLink: "https://github.com/FreeCharles02",

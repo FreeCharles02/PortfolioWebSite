@@ -22,9 +22,6 @@ const ProjectCard = ({ imageSrc, name, description, githubLink, repoLink }: Proj
                         alt={name}
                         src={imageSrc}
                     />
-                    <Avatar.Root shape="circle" className="size-24! border-3 border-surface-0 dark:border-surface-900 absolute -bottom-12! left-4!">
-                        <Avatar.Image src={imageSrc} />
-                    </Avatar.Root>
                 </Card.Header>
                 <Card.Body className="pt-16!">
                     <Card.Caption>

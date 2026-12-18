@@ -2,6 +2,11 @@ import ProjectCard from "./misc/projectcard"
 import photonflight from "../../assets/dronelaptop.jpg"
 import photonflightui from "../../assets/uiflight.png"
 import storm25 from "../../assets/STORM25.jpg"
+import bmo from "../../assets/bmo.jpg"
+import mangakure from "../../assets/mangakure.jpg"
+import tutorhub from "../../assets/tutorhub.png"
+import storm26 from "../../assets/storm26.jpg"
+import podium from "../../assets/podium.png"
 
 const Projects = () => {
     const githubLink = "https://github.com/FreeCharles02"
@@ -28,6 +33,47 @@ const projectdata = [
         githubLink: githubLink,
         repoLink: "https://github.com/FreeCharles02/Robot-Controller"
     },
+
+    {
+       imageSrc: bmo,
+       name: "BMO",
+       description: "Recreated BMO in adventure time by training a local LLM to pipe responses to a voice model to respond to user transcribed voice prompts",
+       githubLink: githubLink,
+       repoLink: "https://github.com/FreeCharles02/BMO" 
+    },
+
+    {
+        imageSrc: mangakure,
+        name: "MangaKure",
+        description: "Online database and marketplace dedicated to the exchange and community surrounding Japanese graphic novels.",
+        githubLink: githubLink,
+        repoLink: "https://github.com/FreeCharles02/Mangakure" 
+    }, 
+
+    {
+        imageSrc: tutorhub,
+        name: "TutorHub",
+        description: "Tutorhub is a web based solution to help people connect with local tutors in their area and allows for tutors to sell their services. HackOKState submission: ranked 5th!",
+        githubLink: githubLink,
+        repoLink: "https://github.com/FreeCharles02/TutorHubOkstate",  
+    },
+
+    {
+        imageSrc: storm26,
+        name: "Storm 2026 Submission",
+        description: "Autonomous tele-operated robot utilizing computer vision and apriltags to address power outage and flash flood scenario for STORM 2026 Submission",
+        githubLink: githubLink,
+        repoLink: "https://github.com/FreeCharles02/distance_for_apriltags"
+    },
+
+    {
+        imageSrc: podium,
+        name: "Self-Driving Podium",
+        description: "Self-Driving Speaking Podium follows around the user allowing for convince in transportation and speech on a swerve drive train, ROS2 system powered by Rust", 
+        githubLink: githubLink, 
+        repoLink: "#"
+    }
+
 ]
     return(
         <div className="row d-flex">

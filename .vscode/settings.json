@@ -1,0 +1,6 @@
+{
+  "debug.javascript.autoExpandGetters": true,
+  "debug.javascript.usePreview": true,
+  "debug.javascript.sourceMaps": true,
+  "debug.terminal.clearBeforeExecution": true
+}

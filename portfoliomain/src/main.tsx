@@ -15,57 +15,57 @@ const blueBlackTheme = {
   },
   semantic: {
     primary: {
-      50: '#e3f2fd',
-      100: '#bbdefb',
-      200: '#90caf9',
-      300: '#64b5f6',
-      400: '#42a5f5',
-      500: '#2196f3',
-      600: '#1e88e5',
-      700: '#1976d2',
-      800: '#1565c0',
-      900: '#0d47a1',
+      50: '#e0f2ff',
+      100: '#bae6fd',
+      200: '#7dd3fc',
+      300: '#38bdf8',
+      400: '#0ea5e9',
+      500: '#06b6d4',
+      600: '#0891b2',
+      700: '#0e7490',
+      800: '#155e75',
+      900: '#164e63',
     },
     accent: {
-      50: '#e3f2fd',
-      100: '#bbdefb',
-      200: '#90caf9',
-      300: '#64b5f6',
-      400: '#42a5f5',
-      500: '#2196f3',
-      600: '#1e88e5',
-      700: '#1976d2',
-      800: '#1565c0',
-      900: '#0d47a1',
+      50: '#e0f2ff',
+      100: '#bae6fd',
+      200: '#7dd3fc',
+      300: '#38bdf8',
+      400: '#0ea5e9',
+      500: '#06b6d4',
+      600: '#0891b2',
+      700: '#0e7490',
+      800: '#155e75',
+      900: '#164e63',
     },
     surface: {
-      0: '#000000',
-      50: '#0a0e27',
-      100: '#111633',
-      200: '#1a1f3a',
-      300: '#252d47',
-      400: '#303850',
-      500: '#3a4559',
-      600: '#4a5568',
-      700: '#5a6578',
-      800: '#6b7689',
-      900: '#a0aec0',
+      0: '#051224',
+      50: '#0f172a',
+      100: '#1e3a4c',
+      200: '#1e40af',
+      300: '#1e3a8a',
+      400: '#1e293b',
+      500: '#475569',
+      600: '#64748b',
+      700: '#94a3b8',
+      800: '#cbd5e1',
+      900: '#e2e8f0',
       950: '#f1f5f9',
     },
     blue: {
-      50: '#e3f2fd',
-      100: '#bbdefb',
-      200: '#90caf9',
-      300: '#64b5f6',
-      400: '#42a5f5',
-      500: '#2196f3',
-      600: '#1e88e5',
-      700: '#1976d2',
-      800: '#1565c0',
-      900: '#0d47a1',
+      50: '#e0f2ff',
+      100: '#bae6fd',
+      200: '#7dd3fc',
+      300: '#38bdf8',
+      400: '#0ea5e9',
+      500: '#06b6d4',
+      600: '#0891b2',
+      700: '#0e7490',
+      800: '#155e75',
+      900: '#164e63',
     },
     gray: {
-      0: '#000000',
+      0: '#051224',
       50: '#0f172a',
       100: '#1e293b',
       200: '#334155',
@@ -82,67 +82,75 @@ const blueBlackTheme = {
   components: {
     button: {
       primary: {
-        background: '#3b82f6',
-        borderColor: '#3b82f6',
-        hoverBackground: '#1e40af',
-        activeBorderColor: '#1e3a8a',
+        background: '#0ea5e9',
+        borderColor: '#0ea5e9',
+        hoverBackground: '#0891b2',
+        activeBorderColor: '#0e7490',
         color: '#ffffff',
         padding: '0.75rem 1.5rem',
         borderRadius: '0.5rem',
         fontWeight: '600',
       },
       secondary: {
-        background: '#eff6ff',
-        borderColor: '#bfdbfe',
-        hoverBackground: '#e0f2ff',
-        color: '#1e40af',
+        background: '#1e40af',
+        borderColor: '#3b82f6',
+        hoverBackground: '#1e3a8a',
+        color: '#bae6fd',
         padding: '0.75rem 1.5rem',
         borderRadius: '0.5rem',
         fontWeight: '600',
       },
     },
     card: {
-      background: '{surface.100}',
-      borderColor: '{surface.300}',
+      background: '#0f172a',
+      borderColor: '#1e40af',
       padding: '1.5rem',
       borderRadius: '0.75rem',
-      boxShadow: '0 2px 8px rgba(0, 0, 0, 0.08)',
+      boxShadow: '0 2px 8px rgba(0, 0, 0, 0.3)',
     },
     panel: {
-      background: '{surface.100}',
-      borderColor: '{surface.300}',
+      background: '#0f172a',
+      borderColor: '#1e40af',
       padding: '1.5rem',
       borderRadius: '0.75rem',
     },
     tabs: {
       tablist: {
-        borderColor: '{surface.200}',
+        borderColor: '#1e40af',
+        backgroundColor: '#051224',
       },
       tab: {
         padding: '1rem',
         color: '#94a3b8',
-        hoverBackground: '#e3f2fd',
+        hoverBackground: '#1e40af',
+        background: '#051224',
       },
       activeTab: {
-        color: '#1e88e5',
-        background: '#e3f2fd',
+        color: '#bae6fd',
+        background: '#1e40af',
       },
       indicator: {
-        background: '#1e88e5',
+        background: '#0ea5e9',
       },
     },
     avatar: {
-      background: '#eff6ff',
-      color: '#3b82f6',
+      background: '#1e40af',
+      color: '#bae6fd',
     },
     divider: {
-      borderColor: '#bfdbfe',
+      borderColor: '#1e40af',
     },
   },
 }
 
 // Add global styles via CSS-in-JS
 const globalStyles = `
+  /* Background */
+  body {
+    background-color: #051224;
+    color: #bae6fd;
+  }
+
   /* Utility classes and global animations */
   @keyframes fadeInUp {
     from {
@@ -159,7 +167,7 @@ const globalStyles = `
   .hero-title {
     font-size: 2.5rem;
     font-weight: 700;
-    background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+    background: linear-gradient(135deg, #38bdf8 0%, #0ea5e9 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -167,27 +175,31 @@ const globalStyles = `
 
   .hero-subtitle {
     font-size: 1.3rem;
-    color: #1e40af;
+    color: #38bdf8;
     font-weight: 500;
   }
 
   .section-title {
     font-size: 1.8rem;
     font-weight: 600;
-    color: #333;
+    color: #bae6fd;
     padding-bottom: 0.5rem;
-    border-bottom: 3px solid #3b82f6;
+    border-bottom: 3px solid #0ea5e9;
     display: inline-block;
   }
 
   /* Card hover effects */
   .p-card {
     transition: all 0.3s ease;
+    background-color: #0f172a;
+    border-color: #1e40af;
+    color: #bae6fd;
   }
 
   .p-card:hover {
     transform: translateY(-2px);
-    box-shadow: 0 4px 16px rgba(30, 64, 175, 0.15);
+    box-shadow: 0 4px 16px rgba(14, 165, 233, 0.3);
+    border-color: #0ea5e9;
   }
 
   /* Button hover effects */
@@ -197,15 +209,15 @@ const globalStyles = `
 
   .p-button:hover {
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(30, 64, 175, 0.3);
+    box-shadow: 0 4px 12px rgba(14, 165, 233, 0.4);
   }
 
   /* Skill tags */
   .skill-tag {
     display: inline-block;
     padding: 0.5rem 1rem;
-    background-color: #f0f0f0;
-    color: #333;
+    background-color: #1e40af;
+    color: #bae6fd;
     border-radius: 20px;
     font-size: 0.9rem;
     font-weight: 500;
@@ -213,8 +225,8 @@ const globalStyles = `
   }
 
   .skill-tag:hover {
-    background-color: #3b82f6;
-    color: white;
+    background-color: #0ea5e9;
+    color: #051224;
     transform: scale(1.05);
   }
 
@@ -223,16 +235,21 @@ const globalStyles = `
     display: flex;
     gap: 1rem;
     padding: 1.5rem;
-    background-color: #f9f9f9;
+    background-color: #0f172a;
     border-radius: 10px;
-    border-left: 4px solid #3b82f6;
+    border-left: 4px solid #0ea5e9;
     transition: all 0.3s ease;
+    color: #bae6fd;
   }
 
   .interest-item:hover {
-    background-color: #eff6ff;
+    background-color: #1e40af;
     transform: translateX(8px);
-    box-shadow: 0 2px 8px rgba(30, 64, 175, 0.15);
+    box-shadow: 0 2px 8px rgba(14, 165, 233, 0.3);
+  }
+
+  .interest-item p {
+    color: #bae6fd;
   }
 
   /* Project cards animation */
@@ -246,6 +263,7 @@ const globalStyles = `
     display: flex;
     flex-direction: column;
     gap: 1rem;
+    background-color: #051224;
   }
 
   .resume-controls {
@@ -255,29 +273,30 @@ const globalStyles = `
 
   .resume-button {
     padding: 0.5rem 1rem;
-    border: 2px solid #bfdbfe;
-    background-color: #f0f8ff;
+    border: 2px solid #1e40af;
+    background-color: #1e40af;
     border-radius: 4px;
     cursor: pointer;
     font-size: 1rem;
     transition: all 0.3s ease;
-    color: #1e40af;
+    color: #bae6fd;
     font-weight: 500;
   }
 
   .resume-button:hover {
-    background-color: #e0f2ff;
-    border-color: #60a5fa;
+    background-color: #0ea5e9;
+    border-color: #0ea5e9;
+    color: #051224;
   }
 
   .resume-button.active {
-    background-color: #3b82f6;
-    color: white;
-    border-color: #3b82f6;
+    background-color: #0ea5e9;
+    color: #051224;
+    border-color: #0ea5e9;
   }
 
   .resume-viewer {
-    box-shadow: 0 2px 8px rgba(30, 64, 175, 0.1);
+    box-shadow: 0 2px 8px rgba(14, 165, 233, 0.2);
     border-radius: 4px;
     overflow-x: hidden;
     overflow-y: auto;
@@ -285,9 +304,10 @@ const globalStyles = `
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: #f0f8ff;
+    background-color: #0f172a;
     padding: 1rem;
     gap: 1rem;
+    border: 1px solid #1e40af;
   }
 
   .react-pdf__Document {
@@ -299,80 +319,142 @@ const globalStyles = `
   }
 
   .react-pdf__Page {
-    box-shadow: 0 2px 8px rgba(30, 64, 175, 0.15);
+    box-shadow: 0 2px 8px rgba(14, 165, 233, 0.2);
     background-color: white;
     border-radius: 4px;
     overflow: hidden;
   }
 
-  /* Dark mode */
-  @media (prefers-color-scheme: dark) {
-    .hero-title {
-      color: #60a5fa;
-    }
+  /* Tab styling */
+  .p-tabs {
+    background-color: #051224;
+  }
 
-    .hero-subtitle {
-      color: #60a5fa;
-    }
+  .p-tabs .p-tablist {
+    background-color: #051224 !important;
+    border-color: #1e40af !important;
+  }
 
-    .section-title {
-      color: #60a5fa;
-      border-bottom-color: #60a5fa;
-    }
+  .p-tabs .p-tab {
+    color: #94a3b8 !important;
+    background-color: #051224 !important;
+  }
 
-    .skill-tag {
-      background-color: #1e3a8a;
-      color: #93c5fd;
-    }
+  .p-tabs .p-tab:hover {
+    background-color: #1e40af !important;
+  }
 
-    .skill-tag:hover {
-      background-color: #3b82f6;
-    }
+  .p-tabs .p-tab[aria-selected="true"] {
+    color: #bae6fd !important;
+    background-color: #1e40af !important;
+  }
 
-    .interest-item {
-      background-color: #1e3a8a;
-      border-left-color: #60a5fa;
-      color: #d0d0d0;
-    }
+  .p-tabs .p-tabs-panels {
+    background-color: #051224 !important;
+  }
 
-    .interest-item:hover {
-      background-color: #1e40af;
-    }
+  .p-tabs .p-tabs-nav {
+    background-color: #051224 !important;
+  }
 
-    .p-card {
-      border-color: #333;
-      background-color: #1e1e1e;
-    }
+  .p-tabpanels {
+    background-color: #051224 !important;
+  }
 
-    .p-card:hover {
-      border-color: #3b82f6;
-    }
+  .p-tabpanel {
+    background-color: #051224 !important;
+  }
 
-    .resume-button {
-      border-color: #1e3a8a;
-      background-color: #1e3a8a;
-      color: #93c5fd;
-    }
+  /* Sidebar styling */
+  .col-lg-4 .p-card,
+  .col-lg-4 .p-card-body,
+  .col-lg-4 .p-card-header {
+    background-color: #0f172a !important;
+    border-color: #1e40af !important;
+  }
 
-    .resume-button:hover {
-      background-color: #1e40af;
-      border-color: #60a5fa;
-    }
+  .col-lg-4 .p-card-title {
+    color: #bae6fd !important;
+  }
 
-    .resume-button.active {
-      background-color: #3b82f6;
-      color: white;
-      border-color: #3b82f6;
-    }
+  .col-lg-4 .p-card-content,
+  .col-lg-4 p {
+    color: #cbd5e1 !important;
+  }
 
-    .resume-viewer {
-      background-color: #111827;
-      box-shadow: 0 2px 8px rgba(30, 64, 175, 0.2);
-    }
+  /* Main content area */
+  .col-lg-8 {
+    background-color: #051224 !important;
+  }
 
-    .react-pdf__Page {
-      background-color: #1e1e1e;
-    }
+  .col-lg-8 .p-card {
+    background-color: #0f172a !important;
+    border-color: #1e40af !important;
+    color: #bae6fd;
+  }
+
+  .col-lg-8 .p-card-body {
+    background-color: #0f172a !important;
+  }
+
+  .col-lg-8 .p-card-header {
+    background-color: #0f172a !important;
+  }
+
+  .col-lg-8 .p-card-title {
+    color: #bae6fd !important;
+  }
+
+  .col-lg-8 .p-card-content,
+  .col-lg-8 .p-card-content p {
+    color: #cbd5e1 !important;
+  }
+
+  /* Tab panel styling */
+  .p-tabs .p-tabs-panels {
+    background-color: #051224 !important;
+  }
+
+  .tab-content {
+    background-color: #051224 !important;
+  }
+
+  /* Section backgrounds */
+  .skills-grid {
+    background-color: #051224;
+  }
+
+  .skills-grid .skill-card {
+    background-color: #0f172a !important;
+    border-color: #1e40af !important;
+  }
+
+  .skill-category {
+    color: #38bdf8 !important;
+  }
+
+  /* Bootstrap overrides */
+  .row,
+  .d-flex {
+    background-color: transparent;
+  }
+
+  /* Text colors */
+  .p-card-title {
+    color: #bae6fd;
+  }
+
+  .p-card-content {
+    color: #cbd5e1;
+  }
+
+  .about-me-container {
+    background-color: #051224;
+    color: #bae6fd;
+  }
+
+  .intro-text {
+    color: #cbd5e1;
   }
 `
 

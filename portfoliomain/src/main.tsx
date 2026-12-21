@@ -297,11 +297,13 @@ const globalStyles = `
     flex-direction: column;
     gap: 1rem;
     background-color: #051224;
+    animation: fadeInUp 0.5s ease-out;
   }
 
   .resume-controls {
     display: flex;
     gap: 1rem;
+    animation: fadeInUp 0.6s ease-out 0.1s both;
   }
 
   .resume-button {
@@ -311,15 +313,18 @@ const globalStyles = `
     border-radius: 4px;
     cursor: pointer;
     font-size: 1rem;
-    transition: all 0.3s ease;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     color: #bae6fd;
     font-weight: 500;
+    animation: fadeInScale 0.6s ease-out 0.2s both;
   }
 
   .resume-button:hover {
     background-color: #0ea5e9;
     border-color: #0ea5e9;
     color: #051224;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(14, 165, 233, 0.4);
   }
 
   .resume-button.active {
@@ -343,6 +348,13 @@ const globalStyles = `
     padding: 1rem;
     gap: 1rem;
     border: 1px solid #1e40af;
+    animation: fadeInUp 0.6s ease-out 0.3s both;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .resume-viewer:hover {
+    box-shadow: 0 8px 24px rgba(14, 165, 233, 0.3);
+    border-color: #0ea5e9;
   }
 
   .react-pdf__Document {
@@ -358,6 +370,13 @@ const globalStyles = `
     background-color: white;
     border-radius: 4px;
     overflow: hidden;
+    animation: fadeInScale 0.6s ease-out 0.4s both;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .react-pdf__Page:hover {
+    box-shadow: 0 8px 24px rgba(14, 165, 233, 0.4);
+    transform: translateY(-4px);
   }
 
   /* Tab styling */

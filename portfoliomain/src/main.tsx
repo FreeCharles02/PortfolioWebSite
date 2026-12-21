@@ -542,6 +542,130 @@ const globalStyles = `
     color: #cbd5e1;
   }
 
+  /* Sidebar Sections */
+  .sidebar-section {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #1e40af;
+  }
+
+  .sidebar-section-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #38bdf8;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.75rem;
+  }
+
+  /* Skills Section */
+  .skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .skill-badge {
+    display: inline-block;
+    padding: 0.4rem 0.8rem;
+    background-color: #1e40af;
+    color: #bae6fd;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border: 1px solid #0ea5e9;
+    transition: all 0.3s ease;
+  }
+
+  .skill-badge:hover {
+    background-color: #0ea5e9;
+    color: #051224;
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(14, 165, 233, 0.4);
+  }
+
+  /* Availability Section */
+  .availability-badge {
+    background-color: #0ea5e9 !important;
+    color: #051224 !important;
+  }
+
+  .status-text {
+    color: #cbd5e1;
+    font-size: 0.85rem;
+    margin-top: 0.75rem;
+    margin-bottom: 0;
+  }
+
+  /* Contact Links Section */
+  .contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .contact-link {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    background-color: #0ea5e9;
+    color: #051224;
+    text-decoration: none;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 2px solid #0ea5e9;
+  }
+
+  .contact-link i {
+    margin-right: 0.5rem;
+  }
+
+  .contact-link:hover {
+    background-color: #0891b2;
+    border-color: #0891b2;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(14, 165, 233, 0.4);
+  }
+
+  .contact-link:active {
+    transform: translateY(0);
+  }
+
+  /* Resume Download Section */
+  .resume-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .resume-button {
+    width: 100% !important;
+    background-color: #0ea5e9 !important;
+    border-color: #0ea5e9 !important;
+    color: #051224 !important;
+    font-weight: 600 !important;
+    padding: 0.75rem 1rem !important;
+    border-radius: 0.5rem !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  }
+
+  .resume-button:hover {
+    background-color: #0891b2 !important;
+    border-color: #0891b2 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 12px rgba(14, 165, 233, 0.4) !important;
+  }
+
+  .resume-button:active {
+    transform: translateY(0) !important;
+  }
+
+  .resume-button i {
+    margin-right: 0.5rem;
+  }
+
   /* CTA Links - Match button styling */
   .cta-link {
     display: inline-flex;

@@ -1,16 +1,19 @@
 import React from 'react';
 import { Timeline } from '@primereact/ui/timeline';
-import { Card } from '@primereact/ui/card';
+import { Avatar } from '@primereact/ui/avatar';
 import './workhistory.css';
 
 interface WorkExperience {
   id: string;
   position: string;
   company: string;
+  startDate: string;
+  endDate: string;
   duration: string;
   description: string;
   icon: string;
   color: string;
+  highlights?: string[];
 }
 
 export default function WorkHistory() {
@@ -19,73 +22,112 @@ export default function WorkHistory() {
       id: '1',
       position: 'Undergraduate Research Assistant',
       company: 'Oklahoma State University',
+      startDate: '2026',
+      endDate: 'Present',
       duration: '2026 - Present',
       description: 'Participated in research to formulate course work for a Mathematical foundations AI class and advanced topics for application of Reinforcement Learning.',
       icon: 'pi pi-code',
-      color: '#9C27B0'
+      color: 'bg-blue-500',
+      highlights: ['AI Research', 'Reinforcement Learning', 'Course Development']
     },
     {
       id: '2',
-      position: 'Robotics Software Engineer Intern',
-      company: 'Feather Medical',
-      duration: 'March 2026 - August',
-      description: 'Developed anatomically accurate model of cervix and crevicular dilation and retraction during labor in Blender,then ported to Unity to create a dynamic Digital Twin of the cervix to allow physicians to make more informed decisions on the state of patient in labor.',
-      icon: 'pi pi-graduation-cap',
-      color: '#673AB7'
+      position: 'Robotics Lead/Officer',
+      company: 'IEEE',
+      startDate: 'March 2026',
+      endDate: 'Present',
+      duration: 'March 2026 - Present',
+      description: 'Manage and lead robotics initiatives and projects. Expertise in Project Management, Internet of Things (IoT), and advanced robotics systems.',
+      icon: 'pi pi-cog',
+      color: 'bg-purple-500',
+      highlights: ['Project Management', 'IoT Systems', 'Team Leadership', 'Robotics']
     },
     {
       id: '3',
-      position: 'Software Engineer Intern',
-      company: 'American Fidelity',
-      duration: '2025 - Present',
-      description: 'Developed a full stack dynamic internal code snippets web application that increased developer productivity and improved software workflow throughout fifteen total agile software development and testing teams.',
-      icon: 'pi pi-briefcase',
-      color: '#FF9800'
+      position: 'Robotics Software Engineer Intern',
+      company: 'Feather Medical',
+      startDate: 'March 2026',
+      endDate: 'August 2026',
+      duration: 'March 2026 - August 2026',
+      description: 'Developed anatomically accurate model of cervix and crevicular dilation and retraction during labor in Blender, then ported to Unity to create a dynamic Digital Twin of the cervix to allow physicians to make more informed decisions.',
+      icon: 'pi pi-graduation-cap',
+      color: 'bg-orange-500',
+      highlights: ['Blender Modeling', 'Unity Development', 'Digital Twin', 'Medical Visualization']
     },
     {
       id: '4',
-      position: 'Robotics Lead/Officer',
-      company: 'IEEE',
-      duration: 'Mar 2026 - Present',
-      description: 'Manage and lead robotics initiatives and projects. Expertise in Project Management, Internet of Things (IoT), and advanced robotics systems.',
-      icon: 'pi pi-cog',
-      color: '#2196F3'
+      position: 'Software Engineer Intern',
+      company: 'American Fidelity',
+      startDate: '2025',
+      endDate: 'Present',
+      duration: '2025 - Present',
+      description: 'Developed a full stack dynamic internal code snippets web application that increased developer productivity and improved software workflow throughout fifteen total agile software development and testing teams.',
+      icon: 'pi pi-briefcase',
+      color: 'bg-blue-500',
+      highlights: ['Full Stack Development', 'Productivity Tools', 'Agile Teams', 'Web Application']
     },
     {
       id: '5',
       position: 'Club Manager',
       company: 'Mercury Robotics',
-      duration: 'Sep 2025 - Feb 2026',
+      startDate: 'September 2025',
+      endDate: 'February 2026',
+      duration: 'September 2025 - February 2026',
       description: 'Managed club operations and activities for Mercury Robotics. Led team coordination and contributed to robotics software development using Back-End Web Development and C++.',
       icon: 'pi pi-users',
-      color: '#FF5722'
+      color: 'bg-red-500',
+      highlights: ['Club Operations', 'C++ Development', 'Back-End Development', 'Team Coordination']
     },
-
   ];
 
   return (
     <div className="work-history-container">
-      <h2>Work History</h2>
-      <Timeline.Root>
-        {experiences.map((exp) => (
-          <Timeline.Event key={exp.id}>
-            <Timeline.Marker>
-              <span className="flex w-2rem h-2rem align-items-center justify-content-center text-white border-circle z-1 shadow-1" style={{ backgroundColor: exp.color }}>
-                <i className={exp.icon}></i>
-              </span>
-            </Timeline.Marker>
-            <Timeline.Separator />
-            <Timeline.Content>
-              <Card.Root>
-                <Card.Header>
-                  <Card.Title>{exp.position}</Card.Title>
-                  <Card.Subtitle>{exp.company}</Card.Subtitle>
-                </Card.Header>
-                <Card.Body>
-                  <p className="work-duration"><strong>{exp.duration}</strong></p>
-                  <p>{exp.description}</p>
-                </Card.Body>
-              </Card.Root>
+      <Timeline.Root align="alternate" className="w-full @container">
+        {experiences.map((exp, index) => (
+          <Timeline.Event key={exp.id} className="mt-4 @max-[480px]:flex-row!">
+            <Timeline.Opposite className="@max-[480px]:hidden">
+              <div className={index % 2 === 0 ? 'text-right' : 'text-left'}>
+                <div className="font-medium text-surface-700 dark:text-surface-200">{exp.startDate}</div>
+                <div className="text-sm text-surface-500 dark:text-surface-400">to {exp.endDate}</div>
+              </div>
+            </Timeline.Opposite>
+            <Timeline.Separator>
+              <>
+                <span className={`flex items-center justify-center w-12 h-12 rounded-full ${exp.color} text-white shadow-lg`}>
+                  <i className={`${exp.icon} text-lg`} />
+                </span>
+
+                {index !== experiences.length - 1 && <Timeline.Connector className="bg-surface-300 dark:bg-surface-600" />}
+              </>
+            </Timeline.Separator>
+            <Timeline.Content className="@max-[480px]:text-left!">
+              <div className="p-5 rounded-xl bg-surface-0 dark:bg-surface-800 border border-surface-200 dark:border-surface-700 shadow-sm mt-2">
+                <div className="hidden @max-[480px]:block mb-2 text-sm text-surface-500 dark:text-surface-400">
+                  {exp.startDate} to {exp.endDate}
+                </div>
+                <div className="flex items-center gap-3 mb-3">
+                  <Avatar.Root shape="circle" size="normal" className="bg-primary/10 text-primary font-semibold">
+                    <Avatar.Fallback>{exp.company.split(' ')[0][0]}{exp.company.split(' ')[1]?.[0] || ''}</Avatar.Fallback>
+                  </Avatar.Root>
+                  <div>
+                    <div className="font-bold text-surface-900 dark:text-surface-0">{exp.position}</div>
+                    <div className="text-sm text-surface-600 dark:text-surface-400">{exp.company}</div>
+                  </div>
+                </div>
+                <p className="text-surface-600 dark:text-surface-300 text-sm leading-relaxed mb-3">{exp.description}</p>
+                {exp.highlights && (
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    {exp.highlights.map((highlight, i) => (
+                      <span
+                        key={i}
+                        className="text-xs px-3 py-1 rounded-full bg-primary/10 text-primary dark:bg-primary/20 font-medium"
+                      >
+                        {highlight}
+                      </span>
+                    ))}
+                  </div>
+                )}
+              </div>
             </Timeline.Content>
           </Timeline.Event>
         ))}

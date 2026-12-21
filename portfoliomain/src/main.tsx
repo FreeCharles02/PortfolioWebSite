@@ -1137,7 +1137,7 @@ const globalStyles = `
     }
 
     .resume-container {
-      max-height: 600px !important;
+      max-height: 1000px !important;
     }
 
     .p-datatable .p-datatable-thead > tr > th {
@@ -1267,7 +1267,7 @@ const globalStyles = `
     }
 
     .resume-container {
-      max-height: 400px !important;
+      max-height: 800px !important;
       max-width: 100% !important;
     }
 

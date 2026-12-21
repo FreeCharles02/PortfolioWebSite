@@ -50,11 +50,11 @@ const Resume = () => {
           {resumes.resume1.name}
         </button>
         <button
-          className="resume-button download-button"
+          className="download-icon-btn"
           onClick={() => handleDownload(resumes.resume1.path, resumes.resume1.filename)}
           title="Download Web-App Resume"
         >
-          <FaDownload /> Download
+          <FaDownload />
         </button>
       </div>
       <div className="resume-controls">
@@ -65,11 +65,11 @@ const Resume = () => {
           {resumes.resume2.name}
         </button>
         <button
-          className="resume-button download-button"
+          className="download-icon-btn"
           onClick={() => handleDownload(resumes.resume2.path, resumes.resume2.filename)}
           title="Download Robotics Resume"
         >
-          <FaDownload /> Download
+          <FaDownload />
         </button>
       </div>
 

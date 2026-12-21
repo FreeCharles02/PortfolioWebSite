@@ -1,6 +1,7 @@
 import { Chart } from 'react-chartjs-2';
 import { Card } from '@primereact/ui/card';
 import { useEffect, useState } from 'react';
+import { FaExpand, FaTimes } from 'react-icons/fa';
 import {
     Chart as ChartJS,
     RadialLinearScale,
@@ -23,43 +24,31 @@ ChartJS.register(
 );
 
 const SkillGraph = () => {
-    const [chartData, setChartData] = useState(null);
+    const [webDevData, setWebDevData] = useState(null);
+    const [roboticsData, setRoboticsData] = useState(null);
+    const [fullscreenChart, setFullscreenChart] = useState<'webdev' | 'robotics' | null>(null);
 
     useEffect(() => {
-        const data = {
+        // Web Development Skills
+        const webDevChartData = {
             labels: [
                 'Python',
                 'TypeScript/JavaScript',
                 'React',
-                'Full-Stack Development',
+                'Full-Stack Dev',
                 'C# & .NET',
                 'FastAPI',
-                'Zustand',
-                'Redux', 
-                'Next.JS',
-                'MongoDB / Non-relational DB', 
+                'Node.js',
+                'React',
+                'MongoDB',
                 'MSSQL',
-                'Postgres', 
-                'Azure DevOps',
-                // Robotics skills, skills above in robotics section should be zero
-                'CAD',
-                'Tensor Flow', 
-                'Pytorch', 
-                'Yolo', 
-                'Linux', 
-                'C++', 
-                'ROS2', 
-                'Reinforcement Learning',
-                'Transformers & RNNs', 
-                'Numpy',
-                'OpenCV',
-                'Jax',
-                'CMAKE'
+                'PostgreSQL',
+                'Azure DevOps'
             ],
             datasets: [
                 {
                     label: 'Web Development',
-                    data: [75, 90, 90, 80, 78, 65, 77, 60, '70', '68', '98', '82', '83', 0, 0, 0, 0 ,0 , 0 ,0, 0 , 0 ,0 , 0 , 0 , 0],
+                    data: [75, 90, 90, 80, 78, 65, 75, 85, 85, 98, 82, 83],
                     borderColor: '#0ea5e9',
                     backgroundColor: 'rgba(14, 165, 233, 0.15)',
                     borderWidth: 2,
@@ -70,10 +59,30 @@ const SkillGraph = () => {
                     pointHoverRadius: 7,
                     fill: true,
                     tension: 0.4
-                },
+                }
+            ]
+        };
+
+        // Robotics & Machine Learning Skills
+        const roboticsChartData = {
+            labels: [
+                'Python',
+                'C++',
+                'ROS2',
+                'CAD',
+                'TensorFlow',
+                'PyTorch',
+                'YOLO',
+                'OpenCV',
+                'Linux',
+                'Control Systems',
+                'Computer Vision',
+                'Machine Learning'
+            ],
+            datasets: [
                 {
-                    label: 'Robotics & Machine Learning',
-                    data: [98, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 25, 55, 75, 65, 95, 78, 75, 66, 78, 78, 66, 55, 80],
+                    label: 'Robotics & ML',
+                    data: [98, 95, 85, 75, 55, 75, 65, 85, 95, 80, 85, 80],
                     borderColor: '#8b5cf6',
                     backgroundColor: 'rgba(139, 92, 246, 0.15)',
                     borderWidth: 2,
@@ -87,8 +96,11 @@ const SkillGraph = () => {
                 }
             ]
         };
-        // @ts-expect-error-Needed to set data for chart 
-        setChartData(data);
+
+        // @ts-expect-error-Needed to set data for chart
+        setWebDevData(webDevChartData);
+        // @ts-expect-error-Needed to set data for chart
+        setRoboticsData(roboticsChartData);
     }, []);
 
     const chartOptions = {
@@ -99,7 +111,7 @@ const SkillGraph = () => {
                 labels: {
                     color: '#bae6fd',
                     font: {
-                        size: 12,
+                        size: window.innerWidth <= 768 ? 14 : 12,
                         weight: 600
                     }
                 }
@@ -113,7 +125,7 @@ const SkillGraph = () => {
                     stepSize: 20,
                     color: '#94a3b8',
                     font: {
-                        size: 11
+                        size: window.innerWidth <= 768 ? 13 : 11
                     },
                     backdropColor: 'transparent'
                 },
@@ -123,14 +135,34 @@ const SkillGraph = () => {
                 pointLabels: {
                     color: '#bae6fd',
                     font: {
-                        size: 12,
+                        size: window.innerWidth <= 768 ? 14 : 12,
                         weight: 600
                     },
-                    padding: 15
+                    padding: window.innerWidth <= 480 ? 20 : 15
                 }
             }
         }
     };
+
+    const ChartCard = ({ title, data, type }: { title: string; data: any; type: 'webdev' | 'robotics' }) => (
+        <Card.Root className="skills-graph-card">
+            <Card.Header className="chart-header">
+                <h3 className="chart-title">{title}</h3>
+                <button
+                    className="fullscreen-btn"
+                    onClick={() => setFullscreenChart(type)}
+                    title="View fullscreen"
+                >
+                    <FaExpand />
+                </button>
+            </Card.Header>
+            <Card.Body>
+                {data && (
+                    <Chart type="radar" data={data} options={chartOptions} className="skills-chart" />
+                )}
+            </Card.Body>
+        </Card.Root>
+    );
 
     return (
         <div className="skills-graph-container">
@@ -139,13 +171,38 @@ const SkillGraph = () => {
                 <p className="hero-subtitle">Technical Proficiency Visualization</p>
             </div>
 
-            <Card.Root className="skills-graph-card">
-                <Card.Body>
-                    {chartData && (
-                        <Chart type="radar" data={chartData} options={chartOptions} className="skills-chart" />
-                    )}
-                </Card.Body>
-            </Card.Root>
+            <div className="skills-charts-wrapper">
+                <ChartCard title="Web Development" data={webDevData} type="webdev" />
+                <ChartCard title="Robotics & Machine Learning" data={roboticsData} type="robotics" />
+            </div>
+
+            {/* Fullscreen Modal */}
+            {fullscreenChart && (
+                <div className="chart-fullscreen-overlay" onClick={() => setFullscreenChart(null)}>
+                    <div className="chart-fullscreen-modal" onClick={(e) => e.stopPropagation()}>
+                        <button
+                            className="close-fullscreen-btn"
+                            onClick={() => setFullscreenChart(null)}
+                        >
+                            <FaTimes />
+                        </button>
+                        <div className="fullscreen-chart-container">
+                            {fullscreenChart === 'webdev' && webDevData && (
+                                <>
+                                    <h2 className="fullscreen-chart-title">Web Development Skills</h2>
+                                    <Chart type="radar" data={webDevData} options={chartOptions} />
+                                </>
+                            )}
+                            {fullscreenChart === 'robotics' && roboticsData && (
+                                <>
+                                    <h2 className="fullscreen-chart-title">Robotics & Machine Learning Skills</h2>
+                                    <Chart type="radar" data={roboticsData} options={chartOptions} />
+                                </>
+                            )}
+                        </div>
+                    </div>
+                </div>
+            )}
 
             <div className="skills-info-section">
                 <h2 className="section-title">About My Skills</h2>

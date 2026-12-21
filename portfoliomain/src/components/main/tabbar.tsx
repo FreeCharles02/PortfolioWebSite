@@ -5,6 +5,7 @@ import Projects from "../tab-components/projects"
 import WorkHistory from "../tab-components/workhistory"
 import Resume from '../tab-components/resume';
 import AboutMe from '../tab-components/aboutme';
+import SkillGraph from '../tab-components/skills';
 
 const TabBar = () => {
     const tabs = [
@@ -32,7 +33,7 @@ const TabBar = () => {
         {
             id: 'skill-graph',
             title: 'Skills',
-            content: ''
+            content: <SkillGraph />
         }
     ];
 

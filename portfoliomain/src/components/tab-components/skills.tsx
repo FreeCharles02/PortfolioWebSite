@@ -33,7 +33,7 @@ const SkillGraph = () => {
         const webDevChartData = {
             labels: [
                 'Python',
-                'TypeScript/JavaScript',
+                'TypeScript',
                 'React',
                 'Full-Stack Dev',
                 'C# & .NET',
@@ -43,7 +43,7 @@ const SkillGraph = () => {
                 'MongoDB',
                 'MSSQL',
                 'PostgreSQL',
-                'Azure DevOps'
+                'Azure'
             ],
             datasets: [
                 {

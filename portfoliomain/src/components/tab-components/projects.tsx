@@ -75,12 +75,18 @@ const projectdata = [
 
 ]
     return(
-        <div className="row d-flex">
+        <div className="projects-container">
+            <div className="projects-hero">
+                <h1 className="hero-title">Projects</h1>
+                <p className="hero-subtitle">Featured Work & Notable Contributions</p>
+            </div>
+            <div className="row d-flex">
             {projectdata.map((data, i) => (
                 <div className="col-3 col-md-4 mt-3" key={i}>
                     <ProjectCard {...data}/>
                 </div>
             ))}
+            </div>
         </div>
     )
 }

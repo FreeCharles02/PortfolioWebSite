@@ -1,5 +1,10 @@
 import { Timeline } from '@primereact/ui/timeline';
 import { Avatar } from '@primereact/ui/avatar';
+import osuLogo from '../../assets/oklahoma-state.png';
+import ieeelogo from '../../assets/ieee.png';
+import featherMedicalLogo from '../../assets/feather-medical.png';
+import americanFidelityLogo from '../../assets/american-fidelity.png';
+import mercuryRoboticsLogo from '../../assets/mercury-robotics.png';
 
 
 interface WorkExperience {
@@ -12,6 +17,7 @@ interface WorkExperience {
   description: string;
   icon: string;
   color: string;
+  image?: string;
   highlights?: string[];
 }
 
@@ -27,6 +33,7 @@ export default function WorkHistory() {
       description: 'Participated in research to formulate course work for a Mathematical foundations AI class and advanced topics for application of Reinforcement Learning.',
       icon: 'pi pi-code',
       color: 'bg-blue-500',
+      image: osuLogo,
       highlights: ['AI Research', 'Reinforcement Learning', 'Course Development']
     },
     {
@@ -39,6 +46,7 @@ export default function WorkHistory() {
       description: 'Manage and lead robotics initiatives and projects. Expertise in Project Management, Internet of Things (IoT), and advanced robotics systems.',
       icon: 'pi pi-cog',
       color: 'bg-purple-500',
+      image: ieeelogo,
       highlights: ['Project Management', 'IoT Systems', 'Team Leadership', 'Robotics']
     },
     {
@@ -51,6 +59,7 @@ export default function WorkHistory() {
       description: 'Developed anatomically accurate model of cervix and crevicular dilation and retraction during labor in Blender, then ported to Unity to create a dynamic Digital Twin of the cervix to allow physicians to make more informed decisions.',
       icon: 'pi pi-graduation-cap',
       color: 'bg-orange-500',
+      image: featherMedicalLogo,
       highlights: ['Blender Modeling', 'Unity Development', 'Digital Twin', 'Medical Visualization']
     },
     {
@@ -63,6 +72,7 @@ export default function WorkHistory() {
       description: 'Developed a full stack dynamic internal code snippets web application that increased developer productivity and improved software workflow throughout fifteen total agile software development and testing teams.',
       icon: 'pi pi-briefcase',
       color: 'bg-blue-500',
+      image: americanFidelityLogo,
       highlights: ['Full Stack Development', 'Productivity Tools', 'Agile Teams', 'Web Application']
     },
     {
@@ -75,12 +85,17 @@ export default function WorkHistory() {
       description: 'Managed club operations and activities for Mercury Robotics. Led team coordination and contributed to robotics software development using Back-End Web Development and C++.',
       icon: 'pi pi-users',
       color: 'bg-red-500',
+      image: mercuryRoboticsLogo,
       highlights: ['Club Operations', 'C++ Development', 'Back-End Development', 'Team Coordination']
     },
   ];
 
   return (
     <div className="work-history-container">
+      <div className="work-history-hero">
+        <h1 className="hero-title">Work History</h1>
+        <p className="hero-subtitle">Professional Experience & Achievements</p>
+      </div>
       <Timeline.Root align="alternate" className="w-full @container">
         {experiences.map((exp, index) => (
           <Timeline.Event key={exp.id} className="mt-4 @max-[480px]:flex-row!">
@@ -105,9 +120,17 @@ export default function WorkHistory() {
                   {exp.startDate} to {exp.endDate}
                 </div>
                 <div className="flex items-center gap-3 mb-3">
-                  <Avatar.Root shape="circle" size="normal" className="bg-primary/10 text-primary font-semibold">
-                    <Avatar.Fallback>{exp.company.split(' ')[0][0]}{exp.company.split(' ')[1]?.[0] || ''}</Avatar.Fallback>
-                  </Avatar.Root>
+                  {exp.image ? (
+                    <img
+                      src={exp.image}
+                      alt={exp.company}
+                      className="w-10 h-10 rounded-full object-cover bg-primary/10"
+                    />
+                  ) : (
+                    <Avatar.Root shape="circle" size="normal" className="bg-primary/10 text-primary font-semibold">
+                      <Avatar.Fallback>{exp.company.split(' ')[0][0]}{exp.company.split(' ')[1]?.[0] || ''}</Avatar.Fallback>
+                    </Avatar.Root>
+                  )}
                   <div>
                     <div className="font-bold text-surface-900 dark:text-surface-0">{exp.position}</div>
                     <div className="text-sm text-surface-600 dark:text-surface-400">{exp.company}</div>

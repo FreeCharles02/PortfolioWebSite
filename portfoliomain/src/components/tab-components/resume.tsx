@@ -26,6 +26,10 @@ const Resume = () => {
 
   return (
     <div className="resume-container">
+      <div className="resume-hero">
+        <h1 className="hero-title">Resume</h1>
+        <p className="hero-subtitle">Multiple Versions for Different Focus Areas</p>
+      </div>
       <div className="resume-controls">
         <button
           className={`resume-button ${selectedResume === 'resume1' ? 'active' : ''}`}

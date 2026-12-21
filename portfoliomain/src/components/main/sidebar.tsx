@@ -25,7 +25,7 @@ const SideBar = () => {
                         src={profilePhoto}
                         width={240}
                         height={240}
-                        className="profile-photo"
+                        className="profile-photo responsive-profile-photo"
                         alt="Charles Kolb"
                         />
                         </div>

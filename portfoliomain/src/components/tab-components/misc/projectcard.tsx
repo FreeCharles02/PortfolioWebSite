@@ -13,10 +13,10 @@ interface ProjectCardProps {
 const ProjectCard = ({ imageSrc, name, description, githubLink, repoLink }: ProjectCardProps) => {
     return (
         <div className="h-100">
-            <Card.Root className="w-60 mx-auto overflow-hidden h-100 mt-2">
+            <Card.Root className="project-card-wrapper mx-auto overflow-hidden h-100 mt-2">
                 <Card.Header className="relative">
                     <img
-                        className="block w-full h-48 object-cover"
+                        className="block w-full project-card-image object-cover"
                         alt={name}
                         src={imageSrc}
                     />
@@ -25,7 +25,7 @@ const ProjectCard = ({ imageSrc, name, description, githubLink, repoLink }: Proj
                     <Card.Caption className="min-h-14">
                         <Card.Title className="font-bold! text-xl!">{name}</Card.Title>
                     </Card.Caption>
-                    <Card.Content className="space-y-4 h-40 overflow-y-auto">
+                    <Card.Content className="project-card-description space-y-4 overflow-y-auto">
                         <p>{description}</p>
                     </Card.Content>
                     <Card.Footer className="flex items-center gap-2 mt-4">

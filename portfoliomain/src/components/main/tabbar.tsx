@@ -42,7 +42,7 @@ const TabBar = () => {
     return (
         <div>
             <Tabs.Root value={activeTab} onValueChange={(e: TabsRootChangeEvent) => setActiveTab(e.value)}>
-                <Tabs.List className="w-full">
+                <Tabs.List className="w-full responsive-tablist">
                     {tabs.map((tab) => (
                         <Tabs.Tab key={tab.id} value={tab.id}>
                             {tab.title}

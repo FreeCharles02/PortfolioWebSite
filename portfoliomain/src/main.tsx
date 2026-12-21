@@ -456,6 +456,11 @@ const globalStyles = `
     box-shadow: 0 0 20px rgba(14, 165, 233, 0.4);
   }
 
+  .responsive-profile-photo {
+    max-width: 240px;
+    max-height: 240px;
+  }
+
   .sidebar-body {
     background-color: #0f172a !important;
     flex: 1;
@@ -523,6 +528,16 @@ const globalStyles = `
 
   .tab-content {
     background-color: #051224 !important;
+  }
+
+  /* Responsive Tab List */
+  .responsive-tablist {
+    display: flex !important;
+    flex-wrap: nowrap;
+  }
+
+  .responsive-tablist .p-tab {
+    flex-shrink: 0;
   }
 
   /* Section backgrounds */
@@ -624,6 +639,23 @@ const globalStyles = `
     color: #cbd5e1;
     line-height: 1.6;
     font-size: 0.95rem;
+  }
+
+  /* Project Card Styles */
+  .project-card-wrapper {
+    max-width: 240px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .project-card-image {
+    height: 192px;
+    width: 100%;
+  }
+
+  .project-card-description {
+    height: 160px;
+    overflow-y: auto;
   }
 
   /* Sidebar Sections */
@@ -845,6 +877,33 @@ const globalStyles = `
     margin-right: 0.5rem;
   }
 
+  /* Resume Viewer Section */
+  .resume-container {
+    padding: 2rem 1rem;
+  }
+
+  .resume-hero {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .resume-controls {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .resume-viewer {
+    max-height: 800px;
+    overflow-y: auto;
+    border: 2px solid #1e40af;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    background-color: #051224;
+  }
+
   /* Work History Timeline */
   .p-timeline {
     background-color: #051224;
@@ -925,6 +984,340 @@ const globalStyles = `
 
   .p-avatar-text {
     color: #bae6fd !important;
+  }
+
+  /* ===== MOBILE RESPONSIVENESS ===== */
+
+  /* Large tablets and small desktops (1024px and below) */
+  @media (max-width: 1024px) {
+    .hero-title {
+      font-size: 2rem;
+    }
+
+    .hero-subtitle {
+      font-size: 1.15rem;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+    }
+
+    .sidebar-title {
+      font-size: 1.25rem;
+    }
+
+    .sidebar-header {
+      padding: 1.5rem 1rem !important;
+    }
+
+    .sidebar-section {
+      margin-top: 1rem !important;
+      padding-top: 1rem !important;
+    }
+
+    .skills-info-grid {
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) !important;
+      gap: 1rem !important;
+    }
+
+    .contact-icons {
+      gap: 0.75rem !important;
+    }
+
+    .contact-icon-link {
+      width: 44px !important;
+      height: 44px !important;
+      font-size: 1.25rem !important;
+    }
+
+    .p-tabs .p-tablist {
+      padding: 0.5rem !important;
+    }
+
+    .p-tab {
+      padding: 0.5rem 1rem !important;
+    }
+
+    .project-card-wrapper {
+      max-width: 208px !important;
+    }
+
+    .project-card-image {
+      height: 160px !important;
+    }
+  }
+
+  /* Tablets (768px and below) */
+  @media (max-width: 768px) {
+    .hero-title {
+      font-size: 1.75rem;
+    }
+
+    .hero-subtitle {
+      font-size: 1rem;
+    }
+
+    .section-title {
+      font-size: 1.25rem;
+    }
+
+    .sidebar-title {
+      font-size: 1.1rem;
+    }
+
+    .sidebar-header {
+      padding: 1rem 0.75rem !important;
+    }
+
+    .sidebar-section {
+      margin-top: 0.75rem !important;
+      padding-top: 0.75rem !important;
+    }
+
+    .sidebar-section-title {
+      font-size: 0.85rem !important;
+    }
+
+    .skills-info-grid {
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)) !important;
+      gap: 0.75rem !important;
+    }
+
+    .skill-badge {
+      padding: 0.3rem 0.6rem !important;
+      font-size: 0.75rem !important;
+    }
+
+    .contact-icons {
+      gap: 0.5rem !important;
+    }
+
+    .contact-icon-link {
+      width: 44px !important;
+      height: 44px !important;
+      font-size: 1rem !important;
+    }
+
+    .interests-container {
+      gap: 0.75rem !important;
+      padding: 1rem !important;
+    }
+
+    .interest-item {
+      padding: 0.75rem !important;
+    }
+
+    .p-tabs .p-tablist {
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      padding: 0.5rem !important;
+    }
+
+    .p-tabs .p-tab {
+      min-width: fit-content;
+      scroll-snap-align: start;
+      padding: 0.5rem 0.75rem !important;
+      font-size: 0.9rem !important;
+    }
+
+    .project-cards-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    .project-card-wrapper {
+      max-width: 100% !important;
+      width: 100% !important;
+    }
+
+    .project-card-image {
+      height: 150px !important;
+    }
+
+    .resume-container {
+      max-height: 600px !important;
+    }
+
+    .p-datatable .p-datatable-thead > tr > th {
+      padding: 0.5rem !important;
+      font-size: 0.85rem !important;
+    }
+
+    .p-datatable .p-datatable-tbody > tr > td {
+      padding: 0.5rem !important;
+      font-size: 0.85rem !important;
+    }
+
+    .timeline-event-title {
+      font-size: 0.95rem !important;
+    }
+
+    .timeline-event-description {
+      font-size: 0.85rem !important;
+    }
+  }
+
+  /* Small phones (480px and below) */
+  @media (max-width: 480px) {
+    .hero-title {
+      font-size: 1.5rem;
+    }
+
+    .hero-subtitle {
+      font-size: 0.9rem;
+    }
+
+    .section-title {
+      font-size: 1.1rem;
+    }
+
+    .sidebar-title {
+      font-size: 1rem;
+    }
+
+    .sidebar-header {
+      padding: 0.75rem 0.5rem !important;
+    }
+
+    .sidebar-section {
+      display: none;
+    }
+
+    .sidebar-section.active {
+      display: block;
+    }
+
+    .sidebar-section-title {
+      font-size: 0.75rem !important;
+    }
+
+    .skill-badge {
+      padding: 0.25rem 0.5rem !important;
+      font-size: 0.65rem !important;
+    }
+
+    .skills-info-grid {
+      grid-template-columns: 1fr !important;
+      gap: 0.5rem !important;
+    }
+
+    .contact-icons {
+      gap: 0.25rem !important;
+    }
+
+    .contact-icon-link {
+      width: 40px !important;
+      height: 40px !important;
+      font-size: 0.9rem !important;
+    }
+
+    .interests-container {
+      gap: 0.5rem !important;
+      padding: 0.75rem !important;
+    }
+
+    .interest-item {
+      padding: 0.5rem !important;
+      font-size: 0.85rem !important;
+    }
+
+    .p-tabs .p-tablist {
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      padding: 0.25rem !important;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.5rem;
+    }
+
+    .p-tabs .p-tab {
+      min-width: fit-content;
+      padding: 0.5rem !important;
+      font-size: 0.75rem !important;
+      min-height: 44px;
+    }
+
+    .p-tab-header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .project-cards-container {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .project-card-wrapper {
+      max-width: 100% !important;
+      width: 100% !important;
+    }
+
+    .project-card-image {
+      height: 120px !important;
+    }
+
+    .project-card-description {
+      max-height: 100px !important;
+      font-size: 0.8rem !important;
+    }
+
+    .resume-container {
+      max-height: 400px !important;
+      max-width: 100% !important;
+    }
+
+    .p-datatable .p-datatable-thead > tr > th {
+      padding: 0.25rem !important;
+      font-size: 0.75rem !important;
+    }
+
+    .p-datatable .p-datatable-tbody > tr > td {
+      padding: 0.25rem !important;
+      font-size: 0.75rem !important;
+    }
+
+    .timeline-event-title {
+      font-size: 0.85rem !important;
+    }
+
+    .timeline-event-description {
+      font-size: 0.75rem !important;
+    }
+
+    .aboutme-container {
+      padding: 0.5rem !important;
+    }
+
+    body, p {
+      font-size: 0.9rem;
+    }
+
+    .p-button {
+      padding: 0.5rem 1rem !important;
+      font-size: 0.85rem !important;
+    }
+
+    .p-card {
+      margin: 0.5rem !important;
+      padding: 1rem !important;
+    }
+
+    .p-card-body {
+      padding: 0.75rem !important;
+    }
+
+    .p-card-title {
+      font-size: 1rem !important;
+    }
+
+    .p-card-subtitle {
+      font-size: 0.8rem !important;
+    }
   }
 `
 

@@ -82,7 +82,7 @@ const projectdata = [
             </div>
             <div className="row d-flex">
             {projectdata.map((data, i) => (
-                <div className="col-3 col-md-4 mt-3" key={i}>
+                <div className="col-3 col-lg-4 col-md-6 col-sm-12 col-12 mt-3" key={i}>
                     <ProjectCard {...data}/>
                 </div>
             ))}

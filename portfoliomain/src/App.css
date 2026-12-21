@@ -161,6 +161,33 @@
   }
 }
 
+/* Mobile responsiveness for app layout */
+.app-container {
+  @media (max-width: 768px) {
+    flex-direction: column;
+  }
+}
+
+.app-sidebar-wrapper {
+  @media (max-width: 768px) {
+    max-height: 320px;
+    overflow-y: auto;
+    padding-left: 0 !important;
+    margin-bottom: 1rem;
+  }
+
+  @media (max-width: 480px) {
+    max-height: 280px;
+    margin-bottom: 0.75rem;
+  }
+}
+
+.app-content-wrapper {
+  @media (max-width: 768px) {
+    padding: 0 !important;
+  }
+}
+
 .ticks {
   position: relative;
   width: 100%;

@@ -3,6 +3,8 @@ import { Tabs, type TabsRootChangeEvent, type TabsRootProps } from '@primereact/
 import * as React from 'react';
 import Projects from "../tab-components/projects"
 import WorkHistory from "../tab-components/workhistory"
+import Resume from '../tab-components/resume';
+
 const TabBar = () => {
     const tabs = [
         {
@@ -23,7 +25,7 @@ const TabBar = () => {
         {
             id: 'resume',
             title: 'Resume',
-            content: ''
+            content: <Resume />
         }
     ];
 

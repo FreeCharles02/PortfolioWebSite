@@ -1,18 +1,28 @@
 import { useState } from 'react';
+import { Document, Page, pdfjs } from 'react-pdf';
+import 'react-pdf/dist/Page/AnnotationLayer.css';
+import 'react-pdf/dist/Page/TextLayer.css';
 import './resume.css';
+
+pdfjs.GlobalWorkerOptions.workerSrc = '/pdf.worker.min.mjs';
 
 const Resume = () => {
   const [selectedResume, setSelectedResume] = useState<'resume1' | 'resume2'>('resume1');
+  const [numPages, setNumPages] = useState<number | null>(null);
 
   const resumes = {
     resume1: {
-      name: 'Resume 1',
-      path: '/resume1.pdf'
+      name: 'Web-App Resume',
+      path: '/resumes/Web-Mobile-Desktop.pdf'
     },
     resume2: {
-      name: 'Resume 2',
-      path: '/resume2.pdf'
+      name: 'Robotics and Control Systems Resume',
+      path: '/resumes/Robotics-Hardware-ControlSystems.pdf'
     }
+  };
+
+  const onDocumentLoadSuccess = ({ numPages }: { numPages: number }) => {
+    setNumPages(numPages);
   };
 
   return (
@@ -33,13 +43,20 @@ const Resume = () => {
       </div>
 
       <div className="resume-viewer">
-        <iframe
-          src={resumes[selectedResume].path}
-          title={resumes[selectedResume].name}
-          width="100%"
-          height="600px"
-          style={{ border: 'none' }}
-        />
+        <Document
+          file={resumes[selectedResume].path}
+          onLoadSuccess={onDocumentLoadSuccess}
+          loading={<div>Loading PDF...</div>}
+          error={<div>Failed to load PDF</div>}
+        >
+          {numPages && Array.from({ length: numPages }, (_, i) => (
+            <Page
+              key={`page_${i + 1}`}
+              pageNumber={i + 1}
+              width={Math.min(800, window.innerWidth - 40)}
+            />
+          ))}
+        </Document>
       </div>
     </div>
   );

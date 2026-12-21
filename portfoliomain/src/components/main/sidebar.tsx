@@ -19,15 +19,16 @@ const SideBar = () => {
     return(
         <div className="sidebar-wrapper">
             <Card.Root className="sidebar-card">
-                {/* Profile Section */}
                 <Card.Header className="sidebar-header">
+                    <div className='flex justify-center items-center'>
                     <img
                         src={profilePhoto}
                         width={240}
                         height={240}
                         className="profile-photo"
                         alt="Charles Kolb"
-                    />
+                        />
+                        </div>
                 </Card.Header>
                 <Card.Body className="sidebar-body">
                     <Card.Title className="sidebar-title">Charles Kolb</Card.Title>
@@ -36,8 +37,6 @@ const SideBar = () => {
                         <p className="intro-text">Hello I'm Charles Kolb welcome to my dev page!</p>
                         <p className="intro-text">Please click on the tabs to explore my work!</p>
                     </Card.Content>
-
-                    {/* Skills Section */}
                     <div className="sidebar-section">
                         <div className="sidebar-section-title">Skills</div>
                         <div className="skills-container">
@@ -47,7 +46,6 @@ const SideBar = () => {
                         </div>
                     </div>
 
-                    {/* Availability Section */}
                     <div className="sidebar-section">
                         <div className="sidebar-section-title">Status</div>
                         <span className="availability-badge">Actively Seeking</span>
@@ -70,7 +68,6 @@ const SideBar = () => {
                         </div>
                     </div>
 
-                    {/* Contact Section */}
                     <div className="sidebar-section">
                         <div className="sidebar-section-title">Contact</div>
                         <div className="contact-item">
@@ -83,7 +80,6 @@ const SideBar = () => {
                         </div>
                     </div>
 
-                    {/* Resume Download Section */}
                     <div className="sidebar-section">
                         <div className="sidebar-section-title">Resume</div>
                         <div className="resume-buttons">

@@ -7,7 +7,6 @@ import mangakure from "../../assets/mangakure.jpg"
 import tutorhub from "../../assets/tutorhub.png"
 import storm26 from "../../assets/storm26.jpg"
 import podium from "../../assets/podium.png"
-
 const Projects = () => {
     const githubLink = "https://github.com/FreeCharles02"
 const projectdata = [

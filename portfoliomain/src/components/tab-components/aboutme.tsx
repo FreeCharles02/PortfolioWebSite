@@ -1,5 +1,6 @@
 import { Card } from '@primereact/ui/card';
 import { Divider } from '@primereact/ui/divider';
+import { FaGithub, FaLinkedin, FaInstagram } from 'react-icons/fa'
 
 const AboutMe = () => {
   const skills = [
@@ -89,14 +90,14 @@ const AboutMe = () => {
             work history and projects to get a better sense of what I've been working on.
           </p>
           <div className="cta-links">
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="cta-link">
-              <i className="pi pi-github mr-2"></i> GitHub
+            <a href="https://github.com/FreeCharles02" target="_blank" rel="noopener noreferrer" className="cta-link">
+              <FaGithub /> GitHub
             </a>
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="cta-link">
-              <i className="pi pi-linkedin mr-2"></i> LinkedIn
+            <a href="https://www.linkedin.com/in/charles-kolb-067b98206/" target="_blank" rel="noopener noreferrer" className="cta-link">
+              <FaLinkedin /> LinkedIn
             </a>
-            <a href="mailto:your.email@example.com" className="cta-link">
-              <i className="pi pi-envelope mr-2"></i> Email
+            <a href="https://www.instagram.com/charlesworkshop?cnvx=YjRzMXQ1NTYxaTBn&utm_source=qr" target="_blank" rel="noopener noreferrer" className="cta-link">
+              <FaInstagram /> Instagram
             </a>
           </div>
         </Card.Body>

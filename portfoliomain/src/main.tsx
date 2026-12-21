@@ -163,6 +163,39 @@ const globalStyles = `
     }
   }
 
+  @keyframes slideInLeft {
+    from {
+      opacity: 0;
+      transform: translateX(-30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes slideInRight {
+    from {
+      opacity: 0;
+      transform: translateX(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes fadeInScale {
+    from {
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
   /* Hero and section styling */
   .hero-title {
     font-size: 2.5rem;
@@ -548,13 +581,51 @@ const globalStyles = `
     color: #f1f5f9;
   }
 
-  .p-timeline-event-content {
-    color: #f1f5f9;
+  .p-timeline-event-opposite {
+    animation: slideInLeft 0.6s ease-out;
   }
 
-  .p-timeline-event-content .p-card {
+  .p-timeline-event:nth-child(even) .p-timeline-event-opposite {
+    animation: slideInRight 0.6s ease-out;
+  }
+
+  .p-timeline-event-opposite div {
+    animation: fadeInScale 0.6s ease-out;
+  }
+
+  .p-timeline-event-content {
+    color: #f1f5f9;
+    animation: fadeInUp 0.6s ease-out 0.2s both;
+  }
+
+  .p-timeline-event {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .p-timeline-event:hover {
+    transform: translateY(-8px);
+  }
+
+  .p-timeline-event:hover .p-card {
+    box-shadow: 0 12px 32px rgba(14, 165, 233, 0.4) !important;
+    border-color: #0ea5e9 !important;
+  }
+
+  .p-timeline-event .p-card {
     background-color: #0f172a !important;
     border-color: #1e40af !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow: 0 0 0 1px #1e40af inset !important;
+  }
+
+  .p-timeline-event:hover .p-card {
+    box-shadow: 0 12px 32px rgba(14, 165, 233, 0.4), 0 0 20px rgba(14, 165, 233, 0.6) !important;
+    border-color: #0ea5e9 !important;
+  }
+
+  .p-timeline-event .p-card:hover {
+    box-shadow: 0 12px 32px rgba(14, 165, 233, 0.4), 0 0 20px rgba(14, 165, 233, 0.6) !important;
+    border-color: #0ea5e9 !important;
   }
 
   .p-timeline-event-content .p-card-title {

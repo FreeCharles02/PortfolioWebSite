@@ -1,6 +1,24 @@
-import { Chart } from '@primereact/ui/chart';
+import { Chart } from 'react-chartjs-2';
 import { Card } from '@primereact/ui/card';
 import { useEffect, useState } from 'react';
+import {
+    Chart as ChartJS,
+    RadialLinearScale,
+    PointElement,
+    LineElement,
+    Filler,
+    Tooltip,
+    Legend
+} from 'chart.js';
+
+ChartJS.register(
+    RadialLinearScale,
+    PointElement,
+    LineElement,
+    Filler,
+    Tooltip,
+    Legend
+);
 
 const SkillGraph = () => {
     const [chartData, setChartData] = useState(null);
@@ -46,7 +64,7 @@ const SkillGraph = () => {
                     color: '#bae6fd',
                     font: {
                         size: 12,
-                        weight: '600'
+                        weight: 600
                     }
                 }
             }
@@ -70,7 +88,7 @@ const SkillGraph = () => {
                     color: '#bae6fd',
                     font: {
                         size: 12,
-                        weight: '600'
+                        weight: 600
                     },
                     padding: 15
                 }

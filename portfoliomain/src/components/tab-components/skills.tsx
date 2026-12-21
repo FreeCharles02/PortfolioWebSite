@@ -1,4 +1,4 @@
-import { Chart } from 'primereact/chart';
+import { Chart } from '@primereact/ui/chart';
 import { Card } from '@primereact/ui/card';
 import { useEffect, useState } from 'react';
 

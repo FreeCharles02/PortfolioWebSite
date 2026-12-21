@@ -1,4 +1,3 @@
-import React from 'react';
 import { Timeline } from '@primereact/ui/timeline';
 import { Avatar } from '@primereact/ui/avatar';
 

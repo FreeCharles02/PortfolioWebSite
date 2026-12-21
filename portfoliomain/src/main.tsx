@@ -324,8 +324,10 @@ const globalStyles = `
 
   .resume-button.active {
     background-color: #0ea5e9;
-    color: #051224;
+    color: #ffffff !important;
     border-color: #0ea5e9;
+    box-shadow: 0 4px 12px rgba(14, 165, 233, 0.4);
+    transform: translateY(-2px);
   }
 
   .resume-viewer {
@@ -664,38 +666,6 @@ const globalStyles = `
     box-shadow: 0 8px 20px rgba(14, 165, 233, 0.5);
   }
 
-  /* Text-based Contact Links */
-  .contact-links-text {
-    display: flex;
-    flex-direction: column;
-    gap: 0.75rem;
-  }
-
-  .contact-text-item {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    color: #cbd5e1;
-    margin: 0;
-  }
-
-  .contact-text-item i {
-    color: #0ea5e9;
-    font-size: 1.1rem;
-  }
-
-  .contact-text-item a {
-    color: #bae6fd;
-    text-decoration: none;
-    transition: all 0.3s ease;
-    font-weight: 500;
-  }
-
-  .contact-text-item a:hover {
-    color: #0ea5e9;
-    text-decoration: underline;
-  }
-
   /* Resume Download Section */
   .resume-buttons {
     display: flex;
@@ -723,10 +693,44 @@ const globalStyles = `
 
   .resume-button:active {
     transform: translateY(0) !important;
+    color: white !important;
   }
 
   .resume-button i {
     margin-right: 0.5rem;
+  }
+
+  /* Contact Section */
+  .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: #cbd5e1;
+    margin: 0.5rem 0;
+  }
+
+  .contact-item a {
+    color: #bae6fd;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-weight: 500;
+  }
+
+  .contact-item a:hover {
+    color: #0ea5e9;
+    text-decoration: underline;
+  }
+
+  .contact-item svg {
+    color: #0ea5e9;
+    font-size: 1.1rem;
+  }
+
+  /* Remove divider from Contact section */
+  .sidebar-section:has(.contact-item) {
+    border-top: none;
+    margin-top: 1rem;
+    padding-top: 0;
   }
 
   /* CTA Links - Match button styling */

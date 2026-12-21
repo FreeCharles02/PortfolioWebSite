@@ -3,10 +3,10 @@ import { Divider } from '@primereact/ui/divider';
 
 const AboutMe = () => {
   const skills = [
-    { category: 'Languages', items: ['Python', 'C++', 'TypeScript', 'JavaScript', 'Java'] },
-    { category: 'Web Development', items: ['React', 'Node.js', 'Full Stack Development', 'Web Applications', 'REST APIs'] },
-    { category: 'Robotics & AI', items: ['Reinforcement Learning', 'ROS', 'IoT Systems', 'Control Systems', 'Computer Vision'] },
-    { category: 'Tools & Platforms', items: ['Blender', 'Unity', 'Git', 'Docker', 'AWS'] }
+    { category: 'Languages', items: ['Python', 'C++', 'TypeScript', 'JavaScript', 'Java', 'C#', 'SQL'] },
+    { category: 'Web Development', items: ['React', 'Node.js', 'Full Stack Development','REST APIs', '.NET', 'Next.js', 'FastAPI', 'MSSQL', 'Electron', 'PostgresSQL'] },
+    { category: 'Robotics & AI', items: ['Reinforcement Learning', 'ROS2', 'IoT Systems', 'Control Systems', 'Computer Vision', 'Sensor Fusion', 'Machine Learning', 'STM32'] },
+    { category: 'Tools & Platforms', items: ['Blender', 'Unity', 'Git', 'Docker', 'Azure', 'CAD', 'SolidWorks', 'OnShape', 'KiCad'] }
   ];
 
   const interests = [
@@ -14,7 +14,6 @@ const AboutMe = () => {
     'Robotics and automation',
     'Medical technology and healthcare innovation',
     'Full-stack web development',
-    'Open-source contributions',
     'Team leadership and project management'
   ];
 

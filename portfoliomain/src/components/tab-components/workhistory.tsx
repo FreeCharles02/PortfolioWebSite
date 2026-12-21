@@ -5,7 +5,7 @@ import ieeelogo from '../../assets/ieee.png';
 import featherMedicalLogo from '../../assets/feather-medical.png';
 import americanFidelityLogo from '../../assets/american-fidelity.png';
 import mercuryRoboticsLogo from '../../assets/mercury-robotics.png';
-
+import raisingcanes from '../../assets/raisingcanes.png'
 
 interface WorkExperience {
   id: string;
@@ -88,6 +88,21 @@ export default function WorkHistory() {
       image: mercuryRoboticsLogo,
       highlights: ['Club Operations', 'C++ Development', 'Back-End Development', 'Team Coordination']
     },
+
+    {
+      id: '6',
+      position: 'Restaraunt Zone Manager', 
+      company: 'Raising Canes',
+      startDate: 'December 2020',
+      endDate: 'December 2025', 
+      duration: 'December 2020 - December 2025',
+      description: 'Demonstrated leadership and operational management in a high-volume food service environment. Oversaw crew training, quality control, and adherence to company standards. Managed customer interactions, resolved service issues, and maintained inventory and scheduling responsibilities. Developed strong problem-solving skills and the ability to work effectively under pressure while maintaining service excellence.',
+      icon: 'pi pi-users',
+      color: 'bg-red-500',
+      image: raisingcanes, 
+      highlights: ['Leadership', 'Communication', 'Customer Service', 'Management', 'Organizational Leadership']
+
+    }
   ];
 
   return (

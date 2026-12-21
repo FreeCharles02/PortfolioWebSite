@@ -35,8 +35,7 @@ const SkillGraph = () => {
                 'Python',
                 'TypeScript',
                 'React',
-                'Full-Stack Dev',
-                'C# & .NET',
+                '.NET',
                 'FastAPI',
                 'Node.js',
                 'React',
@@ -48,7 +47,7 @@ const SkillGraph = () => {
             datasets: [
                 {
                     label: 'Web Development',
-                    data: [75, 90, 90, 80, 78, 65, 75, 85, 85, 98, 82, 83],
+                    data: [75, 90, 90, 78, 65, 75, 85, 85, 98, 82, 83],
                     borderColor: '#0ea5e9',
                     backgroundColor: 'rgba(14, 165, 233, 0.15)',
                     borderWidth: 2,

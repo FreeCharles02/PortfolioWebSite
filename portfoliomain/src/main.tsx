@@ -122,12 +122,12 @@ const blueBlackTheme = {
       tab: {
         padding: '1rem',
         color: '#94a3b8',
-        hoverBackground: '#1e40af',
-        background: '#051224',
+        hoverBackground: 'transparent',
+        background: 'transparent',
       },
       activeTab: {
-        color: '#bae6fd',
-        background: '#1e40af',
+        color: '#f1f5f9',
+        background: 'transparent',
       },
       indicator: {
         background: '#0ea5e9',
@@ -337,16 +337,18 @@ const globalStyles = `
 
   .p-tabs .p-tab {
     color: #94a3b8 !important;
-    background-color: #051224 !important;
+    background-color: transparent !important;
+    padding: 1rem !important;
   }
 
   .p-tabs .p-tab:hover {
-    background-color: #1e40af !important;
+    background-color: transparent !important;
+    color: #cbd5e1 !important;
   }
 
   .p-tabs .p-tab[aria-selected="true"] {
-    color: #bae6fd !important;
-    background-color: #1e40af !important;
+    color: #f1f5f9 !important;
+    background-color: transparent !important;
   }
 
   .p-tabs .p-tabs-panels {
@@ -505,6 +507,80 @@ const globalStyles = `
 
   .intro-text {
     color: #cbd5e1;
+  }
+
+  /* CTA Links - Match button styling */
+  .cta-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.75rem 1.5rem;
+    background-color: #0ea5e9;
+    color: #051224;
+    text-decoration: none;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 2px solid #0ea5e9;
+  }
+
+  .cta-link:hover {
+    background-color: #0891b2;
+    border-color: #0891b2;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(14, 165, 233, 0.4);
+  }
+
+  .cta-link:active {
+    transform: translateY(0);
+  }
+
+  .cta-link i {
+    margin-right: 0.5rem;
+  }
+
+  /* Work History Timeline */
+  .p-timeline {
+    background-color: #051224;
+  }
+
+  .p-timeline-event {
+    color: #f1f5f9;
+  }
+
+  .p-timeline-event-content {
+    color: #f1f5f9;
+  }
+
+  .p-timeline-event-content .p-card {
+    background-color: #0f172a !important;
+    border-color: #1e40af !important;
+  }
+
+  .p-timeline-event-content .p-card-title {
+    color: #f1f5f9 !important;
+    font-weight: 700;
+  }
+
+  .p-timeline-event-content .p-card-subtitle {
+    color: #38bdf8 !important;
+  }
+
+  .p-timeline-event-content .p-card-content {
+    color: #e2e8f0 !important;
+  }
+
+  .p-timeline-event-content .p-card-content p {
+    color: #e2e8f0 !important;
+  }
+
+  /* Avatar in timeline */
+  .p-avatar {
+    background-color: #1e40af !important;
+  }
+
+  .p-avatar-text {
+    color: #bae6fd !important;
   }
 `
 

@@ -8,10 +8,12 @@ import {
     LineElement,
     Filler,
     Tooltip,
-    Legend
+    Legend,
+    RadarController
 } from 'chart.js';
 
 ChartJS.register(
+    RadarController,
     RadialLinearScale,
     PointElement,
     LineElement,

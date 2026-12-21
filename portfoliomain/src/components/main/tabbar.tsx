@@ -4,13 +4,14 @@ import * as React from 'react';
 import Projects from "../tab-components/projects"
 import WorkHistory from "../tab-components/workhistory"
 import Resume from '../tab-components/resume';
+import AboutMe from '../tab-components/aboutme';
 
 const TabBar = () => {
     const tabs = [
         {
             id: 'about',
             title: 'About me',
-            content: ''
+            content: <AboutMe />
         },
         {
             id: 'projects',

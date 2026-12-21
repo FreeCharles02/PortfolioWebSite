@@ -91,7 +91,7 @@ export default function WorkHistory() {
 
     {
       id: '6',
-      position: 'Restaraunt Zone Manager', 
+      position: 'Restaurant Zone Manager', 
       company: 'Raising Canes',
       startDate: 'December 2020',
       endDate: 'December 2025', 

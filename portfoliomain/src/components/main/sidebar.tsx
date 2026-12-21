@@ -87,14 +87,14 @@ const SideBar = () => {
                                 className="resume-button"
                                 onClick={() => handleDownloadResume('Web-Mobile-Desktop.pdf')}
                             >
-                                <FaDownload style={{ marginRight: '0.5rem' }} />
+                                <FaDownload />
                                 Web Resume
                             </Button>
                             <Button
                                 className="resume-button"
                                 onClick={() => handleDownloadResume('Robotics-Hardware-ControlSystems.pdf')}
                             >
-                                <FaDownload style={{ marginRight: '0.5rem' }} />
+                                <FaDownload />
                                 Robotics Resume
                             </Button>
                         </div>

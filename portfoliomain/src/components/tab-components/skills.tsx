@@ -85,6 +85,7 @@ const SkillGraph = () => {
                 }
             ]
         };
+        // @ts-expect-error-Needed to set data for chart 
         setChartData(data);
     }, []);
 

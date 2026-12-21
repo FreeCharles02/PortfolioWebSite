@@ -1,6 +1,5 @@
 import { Card } from '@primereact/ui/card';
 import { Divider } from '@primereact/ui/divider';
-import './aboutme.css';
 
 const AboutMe = () => {
   const skills = [

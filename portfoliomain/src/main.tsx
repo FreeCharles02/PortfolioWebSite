@@ -601,6 +601,10 @@ const globalStyles = `
     animation: fadeInScale 0.6s ease-out 0.3s both;
   }
 
+  .skills-graph-card {
+    min-height: 400px;
+  }
+
   .skills-info-section {
     padding: 2rem 1rem;
     animation: fadeInUp 0.6s ease-out 0.4s both;
@@ -812,6 +816,16 @@ const globalStyles = `
 
   .resume-button i {
     margin-right: 0.5rem;
+  }
+
+  .download-button {
+    background-color: #10b981 !important;
+    border-color: #10b981 !important;
+  }
+
+  .download-button:hover {
+    background-color: #059669 !important;
+    border-color: #059669 !important;
   }
 
   /* Contact Section */
@@ -1083,6 +1097,10 @@ const globalStyles = `
       gap: 0.75rem !important;
     }
 
+    .skills-graph-card {
+      min-height: 500px !important;
+    }
+
     .skill-badge {
       padding: 0.3rem 0.6rem !important;
       font-size: 0.75rem !important;
@@ -1201,6 +1219,10 @@ const globalStyles = `
     .skills-info-grid {
       grid-template-columns: 1fr !important;
       gap: 0.5rem !important;
+    }
+
+    .skills-graph-card {
+      min-height: 450px !important;
     }
 
     .contact-icons {

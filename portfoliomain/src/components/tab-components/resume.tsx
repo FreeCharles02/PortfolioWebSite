@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Document, Page, pdfjs } from 'react-pdf';
 import 'react-pdf/dist/Page/AnnotationLayer.css';
 import 'react-pdf/dist/Page/TextLayer.css';
+import { FaDownload } from 'react-icons/fa';
 
 pdfjs.GlobalWorkerOptions.workerSrc = '/pdf.worker.min.mjs';
 
@@ -12,16 +13,27 @@ const Resume = () => {
   const resumes = {
     resume1: {
       name: 'Web-App Resume',
-      path: '/resumes/Web-Mobile-Desktop.pdf'
+      path: '/resumes/Web-Mobile-Desktop.pdf',
+      filename: 'Web-Mobile-Desktop.pdf'
     },
     resume2: {
       name: 'Robotics and Control Systems Resume',
-      path: '/resumes/Robotics-Hardware-ControlSystems.pdf'
+      path: '/resumes/Robotics-Hardware-ControlSystems.pdf',
+      filename: 'Robotics-Hardware-ControlSystems.pdf'
     }
   };
 
   const onDocumentLoadSuccess = ({ numPages }: { numPages: number }) => {
     setNumPages(numPages);
+  };
+
+  const handleDownload = (resumePath: string, filename: string) => {
+    const link = document.createElement('a');
+    link.href = resumePath;
+    link.download = filename;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
   };
 
   return (
@@ -38,10 +50,26 @@ const Resume = () => {
           {resumes.resume1.name}
         </button>
         <button
+          className="resume-button download-button"
+          onClick={() => handleDownload(resumes.resume1.path, resumes.resume1.filename)}
+          title="Download Web-App Resume"
+        >
+          <FaDownload /> Download
+        </button>
+      </div>
+      <div className="resume-controls">
+        <button
           className={`resume-button ${selectedResume === 'resume2' ? 'active' : ''}`}
           onClick={() => setSelectedResume('resume2')}
         >
           {resumes.resume2.name}
+        </button>
+        <button
+          className="resume-button download-button"
+          onClick={() => handleDownload(resumes.resume2.path, resumes.resume2.filename)}
+          title="Download Robotics Resume"
+        >
+          <FaDownload /> Download
         </button>
       </div>
 

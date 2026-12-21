@@ -56,19 +56,30 @@ const SideBar = () => {
                     {/* Contact Section */}
                     <div className="sidebar-section">
                         <div className="sidebar-section-title">Connect</div>
-                        <div className="contact-links">
-                            <a href="https://github.com/FreeCharles02" target="_blank" rel="noopener noreferrer" className="contact-link">
+                        <div className="contact-icons">
+                            <a href="https://github.com/FreeCharles02" target="_blank" rel="noopener noreferrer" className="contact-icon-link" title="GitHub">
                                 <i className="pi pi-github"></i>
-                                GitHub
                             </a>
-                            <a href="https://www.linkedin.com/jobs/" target="_blank" rel="noopener noreferrer" className="contact-link">
+                            <a href="https://www.linkedin.com/jobs/" target="_blank" rel="noopener noreferrer" className="contact-icon-link" title="LinkedIn">
                                 <i className="pi pi-linkedin"></i>
-                                LinkedIn
                             </a>
-                            <a href="mailto:charleskolb02@gmail.com" className="contact-link">
+                            <a href="mailto:charleskolb02@gmail.com" className="contact-icon-link" title="Email">
                                 <i className="pi pi-envelope"></i>
-                                Email
                             </a>
+                        </div>
+                        <div className="contact-links-text">
+                            <p className="contact-text-item">
+                                <i className="pi pi-github"></i>
+                                <a href="https://github.com/FreeCharles02" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            </p>
+                            <p className="contact-text-item">
+                                <i className="pi pi-linkedin"></i>
+                                <a href="https://www.linkedin.com/jobs/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                            </p>
+                            <p className="contact-text-item">
+                                <i className="pi pi-envelope"></i>
+                                <a href="mailto:charleskolb02@gmail.com">charleskolb02@gmail.com</a>
+                            </p>
                         </div>
                     </div>
 

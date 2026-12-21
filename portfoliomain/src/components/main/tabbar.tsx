@@ -27,6 +27,12 @@ const TabBar = () => {
             id: 'resume',
             title: 'Resume',
             content: <Resume />
+        },
+
+        {
+            id: 'skill-graph',
+            title: 'Skills',
+            content: ''
         }
     ];
 

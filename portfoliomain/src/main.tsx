@@ -633,6 +633,69 @@ const globalStyles = `
     transform: translateY(0);
   }
 
+  /* Icon-only Contact Section */
+  .contact-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #1e40af;
+  }
+
+  .contact-icon-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background-color: #1e40af;
+    color: #0ea5e9;
+    border-radius: 50%;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 2px solid #0ea5e9;
+    font-size: 1.5rem;
+  }
+
+  .contact-icon-link:hover {
+    background-color: #0ea5e9;
+    color: #051224;
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(14, 165, 233, 0.5);
+  }
+
+  /* Text-based Contact Links */
+  .contact-links-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .contact-text-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: #cbd5e1;
+    margin: 0;
+  }
+
+  .contact-text-item i {
+    color: #0ea5e9;
+    font-size: 1.1rem;
+  }
+
+  .contact-text-item a {
+    color: #bae6fd;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-weight: 500;
+  }
+
+  .contact-text-item a:hover {
+    color: #0ea5e9;
+    text-decoration: underline;
+  }
+
   /* Resume Download Section */
   .resume-buttons {
     display: flex;

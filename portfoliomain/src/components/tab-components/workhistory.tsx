@@ -102,7 +102,7 @@ export default function WorkHistory() {
       image: raisingcanes, 
       highlights: ['Leadership', 'Communication', 'Customer Service', 'Management', 'Organizational Leadership']
 
-    }
+    } 
   ];
 
   return (

@@ -37,17 +37,16 @@ const SkillGraph = () => {
                 'React',
                 '.NET',
                 'FastAPI',
-                'Node.js',
                 'React',
                 'MongoDB',
                 'MSSQL',
-                'PostgreSQL',
+                'Postgres',
                 'Azure'
             ],
             datasets: [
                 {
                     label: 'Web Development',
-                    data: [75, 90, 90, 78, 65, 75, 85, 85, 98, 82, 83],
+                    data: [75, 90, 90, 78, 65, 85, 85, 98, 82, 83],
                     borderColor: '#0ea5e9',
                     backgroundColor: 'rgba(14, 165, 233, 0.15)',
                     borderWidth: 2,

@@ -74,14 +74,12 @@ const SkillGraph = () => {
                 'YOLO',
                 'OpenCV',
                 'Linux',
-                'Control Systems',
-                'Computer Vision',
-                'Machine Learning'
+                'ML'
             ],
             datasets: [
                 {
                     label: 'Robotics & ML',
-                    data: [98, 95, 85, 75, 55, 75, 65, 85, 95, 80, 85, 80],
+                    data: [98, 95, 85, 75, 55, 75, 65, 85, 95, 80],
                     borderColor: '#8b5cf6',
                     backgroundColor: 'rgba(139, 92, 246, 0.15)',
                     borderWidth: 2,

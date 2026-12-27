@@ -151,6 +151,15 @@ const globalStyles = `
     color: #bae6fd;
   }
 
+  .background-effects {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+  }
+
   /* Utility classes and global animations */
   @keyframes fadeInUp {
     from {
@@ -298,7 +307,6 @@ const globalStyles = `
     display: flex;
     flex-direction: column;
     gap: 1rem;
-    background-color: #051224;
     animation: fadeInUp 0.5s ease-out;
   }
 
@@ -383,7 +391,7 @@ const globalStyles = `
 
   /* Tab styling */
   .p-tabs {
-    background-color: #051224;
+    background-color: transparent;
   }
 
   .p-tabs .p-tablist {
@@ -408,7 +416,7 @@ const globalStyles = `
   }
 
   .p-tabs .p-tabs-panels {
-    background-color: #051224 !important;
+    background-color: transparent !important;
   }
 
   .p-tabs .p-tabs-nav {
@@ -416,11 +424,11 @@ const globalStyles = `
   }
 
   .p-tabpanels {
-    background-color: #051224 !important;
+    background-color: transparent !important;
   }
 
   .p-tabpanel {
-    background-color: #051224 !important;
+    background-color: transparent !important;
   }
 
   /* Sidebar styling */
@@ -496,10 +504,6 @@ const globalStyles = `
   }
 
   /* Main content area */
-  .col-lg-8 {
-    background-color: #051224 !important;
-  }
-
   .col-lg-8 .p-card {
     background-color: #0f172a !important;
     border-color: #1e40af !important;
@@ -523,15 +527,6 @@ const globalStyles = `
     color: #cbd5e1 !important;
   }
 
-  /* Tab panel styling */
-  .p-tabs .p-tabs-panels {
-    background-color: #051224 !important;
-  }
-
-  .tab-content {
-    background-color: #051224 !important;
-  }
-
   /* Responsive Tab List */
   .responsive-tablist {
     display: flex !important;
@@ -543,10 +538,6 @@ const globalStyles = `
   }
 
   /* Section backgrounds */
-  .skills-grid {
-    background-color: #051224;
-  }
-
   .skills-grid .skill-card {
     background-color: #0f172a !important;
     border-color: #1e40af !important;
@@ -593,7 +584,6 @@ const globalStyles = `
   }
 
   .about-me-container {
-    background-color: #051224;
     color: #bae6fd;
   }
 
@@ -603,7 +593,6 @@ const globalStyles = `
 
   /* Skills Graph Container */
   .skills-graph-container {
-    background-color: #051224;
     color: #bae6fd;
     animation: fadeInUp 0.5s ease-out;
   }
@@ -1088,7 +1077,7 @@ const globalStyles = `
 
   /* Work History Timeline */
   .p-timeline {
-    background-color: #051224;
+    background-color: transparent;
   }
 
   .p-timeline-event {
@@ -1110,6 +1099,10 @@ const globalStyles = `
   .p-timeline-event-content {
     color: #f1f5f9;
     animation: fadeInUp 0.6s ease-out 0.2s both;
+  }
+
+  .p-timeline-event-content > div {
+    background-color: #051224;
   }
 
   .p-timeline-event {

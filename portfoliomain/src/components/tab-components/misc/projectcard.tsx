@@ -3,23 +3,36 @@ import { Button } from '@primereact/ui/button';
 import { Card } from '@primereact/ui/card';
 
 interface ProjectCardProps {
-    imageSrc: string;
+    imageSrc?: string;
+    videoSrc?: string;
     name: string;
     description: string;
     githubLink: string;
     repoLink: string;
 }
 
-const ProjectCard = ({ imageSrc, name, description, githubLink, repoLink }: ProjectCardProps) => {
+const ProjectCard = ({ imageSrc, videoSrc, name, description, githubLink, repoLink }: ProjectCardProps) => {
     return (
         <div className="h-100">
             <Card.Root className="project-card-wrapper mx-auto overflow-hidden h-100 mt-2">
                 <Card.Header className="relative">
-                    <img
-                        className="block w-full project-card-image object-cover"
-                        alt={name}
-                        src={imageSrc}
-                    />
+                    {videoSrc ? (
+                        <video
+                            className="block w-full project-card-image object-cover"
+                            aria-label={name}
+                            src={videoSrc}
+                            autoPlay
+                            loop
+                            muted
+                            playsInline
+                        />
+                    ) : (
+                        <img
+                            className="block w-full project-card-image object-cover"
+                            alt={name}
+                            src={imageSrc}
+                        />
+                    )}
                 </Card.Header>
                 <Card.Body className="pt-16!">
                     <Card.Caption className="min-h-14">

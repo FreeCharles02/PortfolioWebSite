@@ -1,11 +1,11 @@
 import ProjectCard from "./misc/projectcard"
 import photonflight from "../../assets/dronelaptop.jpg"
 import photonflightui from "../../assets/uiflight.png"
-import storm25 from "../../assets/STORM25.jpg"
+import stormComp from "../../assets/StormComp.mp4"
 import bmo from "../../assets/bmo.jpg"
 import mangakure from "../../assets/mangakure.jpg"
 import tutorhub from "../../assets/tutorhub.png"
-import storm26 from "../../assets/storm26.jpg"
+import stormComp2 from "../../assets/StormComp2.mp4"
 import podium from "../../assets/podium.png"
 const Projects = () => {
     const githubLink = "https://github.com/FreeCharles02"
@@ -26,7 +26,7 @@ const projectdata = [
     },
 
     {
-        imageSrc: storm25,
+        videoSrc: stormComp,
         name: "Storm 2025 Submission",
         description: "Lead and assisted in programming a tel-operated robot to navigate a disaster relief scenario involving hailstorm",
         githubLink: githubLink,
@@ -58,7 +58,7 @@ const projectdata = [
     },
 
     {
-        imageSrc: storm26,
+        videoSrc: stormComp2,
         name: "Storm 2026 Submission",
         description: "Autonomous tele-operated robot utilizing computer vision and apriltags to address power outage and flash flood scenario for STORM 2026 Submission",
         githubLink: githubLink,

@@ -5,20 +5,21 @@ import { Card } from '@primereact/ui/card';
 interface ProjectCardProps {
     imageSrc?: string;
     videoSrc?: string;
+    videoClassName?: string;
     name: string;
     description: string;
     githubLink: string;
     repoLink: string;
 }
 
-const ProjectCard = ({ imageSrc, videoSrc, name, description, githubLink, repoLink }: ProjectCardProps) => {
+const ProjectCard = ({ imageSrc, videoSrc, videoClassName = '', name, description, githubLink, repoLink }: ProjectCardProps) => {
     return (
         <div className="h-100">
             <Card.Root className="project-card-wrapper mx-auto overflow-hidden h-100 mt-2">
                 <Card.Header className="relative">
                     {videoSrc ? (
                         <video
-                            className="block w-full project-card-image object-cover"
+                            className={`block w-full project-card-image object-cover ${videoClassName}`}
                             aria-label={name}
                             src={videoSrc}
                             autoPlay

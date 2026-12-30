@@ -796,6 +796,17 @@ const globalStyles = `
     width: 100%;
   }
 
+  /* The drone flies in the upper part of this portrait clip */
+  .project-card-image.drone-video {
+    object-position: center 20%;
+  }
+
+  @media (max-width: 768px) {
+    .project-card-image.drone-video {
+      height: 260px !important;
+    }
+  }
+
   .project-card-description {
     height: 160px;
     overflow-y: auto;

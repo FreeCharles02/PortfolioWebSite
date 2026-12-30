@@ -1,5 +1,5 @@
 import ProjectCard from "./misc/projectcard"
-import photonflight from "../../assets/dronelaptop.jpg"
+import photonflight from "../../assets/PhotonFlight-20s.mp4"
 import photonflightui from "../../assets/uiflight.png"
 import stormComp from "../../assets/StormComp.mp4"
 import bmo from "../../assets/bmo.jpg"
@@ -11,7 +11,8 @@ const Projects = () => {
     const githubLink = "https://github.com/FreeCharles02"
 const projectdata = [
     {
-        imageSrc: photonflight, 
+        videoSrc: photonflight, 
+        videoClassName: "drone-video",
         name: "PhotonFlight - Drone Controls", 
         description: "DroneControls is a ROS 2 workspace for collecting flight sensor data, recording RPLiDAR scans, and converting recorded 2D LiDAR flights into a 3D point cloud. The project combines LiDAR, IMU, GPS, camera, internet-status, servo, and PX4/MAVROS-related nodes into a single workspace for drone research and flight testing.",
         githubLink: githubLink,

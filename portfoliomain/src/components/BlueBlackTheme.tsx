@@ -136,6 +136,10 @@ const blueBlackTheme = {
     divider: {
       borderColor: '#1e40af',
     },
+
+    tag: {
+      
+    }
   },
 }
 
@@ -810,6 +814,19 @@ const globalStyles = `
   .project-card-description {
     height: 160px;
     overflow-y: auto;
+  }
+
+  /* Doubled class outranks PrimeReact's own .p-tag styles */
+  .project-tag.project-tag {
+    padding: 0.25rem 0.7rem;
+    background: #7dd3fc;
+    color: #051224;
+    border: 1px solid #bae6fd;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    box-shadow: 0 0 8px rgba(56, 189, 248, 0.35);
   }
 
   /* Sidebar Sections */

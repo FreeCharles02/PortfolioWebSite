@@ -17,13 +17,15 @@ const projectdata = [
         description: "DroneControls is a ROS 2 workspace for collecting flight sensor data, recording RPLiDAR scans, and converting recorded 2D LiDAR flights into a 3D point cloud. The project combines LiDAR, IMU, GPS, camera, internet-status, servo, and PX4/MAVROS-related nodes into a single workspace for drone research and flight testing.",
         githubLink: githubLink,
         repoLink: "https://github.com/PhotonFlightTeam/DroneControls",
+        tags: ["ROS2", "SBC", "Sensor Fusion", "Aviation", "C++", "Python"]
     },
     {
         videoSrc: photonflightui,
         name: "PhotonFlight - UI",
         description: "Electron desktop app that connects to a Java gRPC backend to monitor and control the PhotonFlight LiDAR drone in real time, including live point-cloud streaming over a secure Tailscale link.",
         githubLink: githubLink,
-        repoLink: "https://github.com/PhotonFlightTeam/PhotonFlight_Electron"
+        repoLink: "https://github.com/PhotonFlightTeam/PhotonFlight_Electron",
+        tags: ["Electron", "React", "Typescript", "FastAPI", "gRPC", "Java", "Postgres"]
     },
 
     {
@@ -31,7 +33,8 @@ const projectdata = [
         name: "Remote-Controlled Hail-Response Vehicle (STORM)",
         description: "Lead and assisted in programming a tel-operated robot to navigate a disaster relief scenario involving hailstorm",
         githubLink: githubLink,
-        repoLink: "https://github.com/FreeCharles02/Robot-Controller"
+        repoLink: "https://github.com/FreeCharles02/Robot-Controller",
+        tags: ["Python", "C++", "Kinematics", "Sockets"]
     },
 
     {
@@ -39,7 +42,8 @@ const projectdata = [
        name: "BMO",
        description: "Recreated BMO in adventure time by training a local LLM to pipe responses to a voice model to respond to user transcribed voice prompts",
        githubLink: githubLink,
-       repoLink: "https://github.com/FreeCharles02/BMO" 
+       repoLink: "https://github.com/FreeCharles02/BMO",
+       tags: ["Python", "Transformers", "LLM", "CAD"]
     },
 
     {
@@ -47,7 +51,8 @@ const projectdata = [
         name: "MangaKure",
         description: "Online database and marketplace dedicated to the exchange and community surrounding Japanese graphic novels.",
         githubLink: githubLink,
-        repoLink: "https://github.com/FreeCharles02/Mangakure" 
+        repoLink: "https://github.com/FreeCharles02/Mangakure",
+        tags: ["MongoDB", "Nextjs", "Authjs", "Javascript"]
     }, 
 
     {
@@ -55,7 +60,8 @@ const projectdata = [
         name: "TutorHub",
         description: "Tutorhub is a web based solution to help people connect with local tutors in their area and allows for tutors to sell their services. HackOKState submission: ranked 5th!",
         githubLink: githubLink,
-        repoLink: "https://github.com/FreeCharles02/TutorHubOkstate",  
+        repoLink: "https://github.com/FreeCharles02/TutorHubOkstate",
+        tags: ["Springboot", "Java", "Vite", "ReactJS", "MSSQL"]  
     },
 
     {
@@ -63,7 +69,8 @@ const projectdata = [
         name: "Autonomous Battery-Retrieval Robot (STORM)",
         description: "Autonomous tele-operated robot utilizing computer vision and apriltags to address power outage and flash flood scenario for STORM 2026 Submission",
         githubLink: githubLink,
-        repoLink: "https://github.com/FreeCharles02/distance_for_apriltags"
+        repoLink: "https://github.com/FreeCharles02/distance_for_apriltags",
+        tags: ["Autonmous", "AprilTags", "Computer Vision", "Yolo"]
     },
 
     {
@@ -71,7 +78,8 @@ const projectdata = [
         name: "Self-Driving Podium",
         description: "Self-Driving Speaking Podium follows around the user allowing for convince in transportation and speech on a swerve drive train, ROS2 system powered by Rust", 
         githubLink: githubLink, 
-        repoLink: "#"
+        repoLink: "#",
+        tags: ["Rust", "CAN", "ESP32"]
     }
 
 ]

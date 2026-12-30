@@ -28,7 +28,7 @@ const projectdata = [
 
     {
         videoSrc: stormComp,
-        name: "Storm 2025 Submission",
+        name: "Remote-Controlled Hail-Response Vehicle (STORM)",
         description: "Lead and assisted in programming a tel-operated robot to navigate a disaster relief scenario involving hailstorm",
         githubLink: githubLink,
         repoLink: "https://github.com/FreeCharles02/Robot-Controller"
@@ -60,7 +60,7 @@ const projectdata = [
 
     {
         videoSrc: stormComp2,
-        name: "Storm 2026 Submission",
+        name: "Autonomous Battery-Retrieval Robot (STORM)",
         description: "Autonomous tele-operated robot utilizing computer vision and apriltags to address power outage and flash flood scenario for STORM 2026 Submission",
         githubLink: githubLink,
         repoLink: "https://github.com/FreeCharles02/distance_for_apriltags"

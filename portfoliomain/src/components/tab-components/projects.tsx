@@ -51,7 +51,7 @@ const projectdata = [
     }, 
 
     {
-        videohhSrc: tutorhub,
+        videoSrc: tutorhub,
         name: "TutorHub",
         description: "Tutorhub is a web based solution to help people connect with local tutors in their area and allows for tutors to sell their services. HackOKState submission: ranked 5th!",
         githubLink: githubLink,

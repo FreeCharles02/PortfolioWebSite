@@ -4,7 +4,7 @@ import photonflightui from "../../assets/uiflight.png"
 import stormComp from "../../assets/StormComp.mp4"
 import bmo from "../../assets/bmo.jpg"
 import mangakure from "../../assets/mangakure.jpg"
-import tutorhub from "../../assets/tutorhub.png"
+import tutorhub from "../../assets/TutorHub.mp4"
 import stormComp2 from "../../assets/StormComp2.mp4"
 import podium from "../../assets/podium.png"
 const Projects = () => {
@@ -51,7 +51,7 @@ const projectdata = [
     }, 
 
     {
-        imageSrc: tutorhub,
+        videohhSrc: tutorhub,
         name: "TutorHub",
         description: "Tutorhub is a web based solution to help people connect with local tutors in their area and allows for tutors to sell their services. HackOKState submission: ranked 5th!",
         githubLink: githubLink,

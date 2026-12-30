@@ -1,6 +1,6 @@
 import ProjectCard from "./misc/projectcard"
 import photonflight from "../../assets/PhotonFlight-20s.mp4"
-import photonflightui from "../../assets/uiflight.png"
+import photonflightui from "../../assets/PhotonUI10.mp4"
 import stormComp from "../../assets/StormComp.mp4"
 import bmo from "../../assets/bmo.jpg"
 import mangakure from "../../assets/mangakure.jpg"
@@ -19,7 +19,7 @@ const projectdata = [
         repoLink: "https://github.com/PhotonFlightTeam/DroneControls",
     },
     {
-        imageSrc: photonflightui,
+        videoSrc: photonflightui,
         name: "PhotonFlight - UI",
         description: "Electron desktop app that connects to a Java gRPC backend to monitor and control the PhotonFlight LiDAR drone in real time, including live point-cloud streaming over a secure Tailscale link.",
         githubLink: githubLink,
